@@ -2,6 +2,15 @@
 
 Full notes per release are in `docs/RELEASE-beta.N.md`.
 
+## 2.1.0
+
+- Compact and responsive on every screen (plans/ui-density-responsive.md, Laure 4 Dec 2026): Windows at 125% and 150% scaling showed every size too large.
+- Controls and buttons 28px, top bar 44px, sidebar rows 28px, sidebar 248px wide; the space scale, page padding, panel insets, row paddings and large margins are one step smaller across the library.
+- Tables: InfiniteTable rows default to 44px (minimum 28px; cells fit rowHeight - 8, was - 16), data table cells 6px 10px.
+- KanbanBoard: compact cards and columns (default column 248px); with a mouse the drag handle floats and the "Move to" menu shows on keyboard focus only.
+- Touch sizes (44px) follow `(pointer: coarse)` only, never the window width. The sidebar folds into the drawer below 1024px (was 760px). The phone header is one row.
+- `Stack` default gap is 8px (was 16px). No API removed; apps that pass explicit sizes keep them.
+
 ## 2.0.0
 
 - The stable 2.0 release: the same code as 2.0.0-beta.41 (fix plan step 27, one baseline). Every app on v2 moves to this tag.

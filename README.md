@@ -1,6 +1,6 @@
 # ARLAB UI V2: Contour
 
-The shared design system for ARLAB internal tools. Glass rim finish with Satin Lift geometry: Satoshi interface and 600-weight headings, DM Mono code, vivid ARLAB pink, neutral charcoal dark surfaces, satin edges and soft elevation. Containers use 14px corners and controls use 7px. Current release: `2.0.0`.
+The shared design system for ARLAB internal tools. Glass rim finish with Satin Lift geometry: Satoshi interface and 600-weight headings, DM Mono code, vivid ARLAB pink, neutral charcoal dark surfaces, satin edges and soft elevation. Containers use 14px corners and controls use 7px. Current release: `2.1.0`.
 
 ```json
 "@arlab/ui": "github:thearlab/arlab-ui#v2.0.0"
