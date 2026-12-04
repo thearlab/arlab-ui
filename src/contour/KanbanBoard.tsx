@@ -38,7 +38,7 @@ export function kanbanDestination<T extends KanbanCard>(cards:T[],cardId:string,
 /** Controlled reusable board. Only presentation state (phone tab, disclosure, drag preview) is local.
  * Arbitrary card content is never wrapped in a button. Open/drag/menu controls are sibling actions.
  */
-export function KanbanBoard<T extends KanbanCard>({columns=[],cards=[],renderCard=(card:T)=>card.id,onCardOpen,onMove,onColumnToggle,getCardLabel,loading=false,error,columnWidth=280,density='regular',height,fill=false,inset='default',bleed=false}:KanbanBoardProps<T>) {
+export function KanbanBoard<T extends KanbanCard>({columns=[],cards=[],renderCard=(card:T)=>card.id,onCardOpen,onMove,onColumnToggle,getCardLabel,loading=false,error,columnWidth=248,density='regular',height,fill=false,inset='default',bleed=false}:KanbanBoardProps<T>) {
   const board=useRef<HTMLDivElement>(null),dragRef=useRef<Drag|null>(null);
   const [availableHeight,setAvailableHeight]=useState<number|null>(null);
   useLayoutEffect(()=>{
@@ -184,7 +184,7 @@ export function KanbanBoard<T extends KanbanCard>({columns=[],cards=[],renderCar
   };
   const tabLabels=columns.map(column=>`${column.title} (${column.count??columnCards(column.id).length})`);
   const tabOptions=tabLabels.map((text,index)=>tabLabels.indexOf(text)!==tabLabels.lastIndexOf(text)?`${text} · ${index+1}`:text);
-  const width=Number.isFinite(columnWidth)?Math.max(220,columnWidth):280;
+  const width=Number.isFinite(columnWidth)?Math.max(200,columnWidth):248;
   const boardStyle={'--ct-kanban-column-width':`${width}px`,height:height??(fill?'100%':Math.min(640,availableHeight??640)),maxHeight:availableHeight??undefined} as CSSProperties;
   const marker=(columnId:string,index:number)=>drag?.to===columnId&&drag.index===index?<li className="ct-kanban-insertion" aria-hidden="true" key={`insert-${index}`}/>:null;
   return <div ref={board} className="ct-kanban-board" data-fill={fill||undefined} data-inset={inset} data-bleed={bleed||undefined} data-density={density} style={boardStyle} aria-busy={loading}

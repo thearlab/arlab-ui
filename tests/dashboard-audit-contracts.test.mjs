@@ -66,7 +66,7 @@ test('richer virtual table cells keep fixed geometry while owning their individu
   {key:'meta',label:'Metadata',lineClamp:3},
   {key:'id',label:'Identifier'},
  ]});
- assert.match(out,/--ct-infinite-row-height:88px/);assert.match(out,/--ct-infinite-cell-height:72px/);
+ assert.match(out,/--ct-infinite-row-height:88px/);assert.match(out,/--ct-infinite-cell-height:80px/);
  assert.match(out,/class="ct-infinite-cell" data-line-clamp="none"><div><strong>Brief title<\/strong><small>Brief attached<\/small>/);
  assert.match(out,/-webkit-line-clamp:3/);assert.match(out,/-webkit-line-clamp:2/);
  const richCell=declarations('.arlab-contour .ct-infinite-cell[data-line-clamp="none"]');

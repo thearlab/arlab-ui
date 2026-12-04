@@ -42,5 +42,5 @@
 @media(max-width:640px) {
   :is(.lib-stat[data-interactive],a.ct-status-stat,button.ct-status-stat) {padding:var(--space-2) var(--space-3);}
   .lib-stat-row:has(> :is([data-interactive],a.ct-status-stat,button.ct-status-stat)) > :is(.lib-stat,.ct-status-stat),
-  .ct-stat-note-row:has(> :is(a.ct-status-stat,button.ct-status-stat)) > .ct-status-stat {padding:var(--space-3) var(--space-4);}
+  .ct-stat-note-row:has(> :is(a.ct-status-stat,button.ct-status-stat)) > .ct-status-stat {padding:var(--space-2) var(--space-4);}
 }

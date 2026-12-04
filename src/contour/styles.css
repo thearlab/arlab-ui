@@ -176,7 +176,7 @@ select {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 30px 0 24px;
+  margin: 18px 0 14px;
   gap: 12px;
 }
 .studio-intro h1 {
@@ -211,7 +211,7 @@ select {
   border-radius: var(--radius-panel);
   background: var(--raise);
   min-height: 126px;
-  padding: 12px 10px;
+  padding: 8px 10px;
   overflow: hidden;
 }
 .direction-card:hover {
@@ -275,7 +275,7 @@ select {
   display: block;
   color: var(--dim);
   font-size: 11px;
-  margin: 8px 0 16px;
+  margin: 8px 0 10px;
 }
 .direction-bottom {
   display: flex;
@@ -311,7 +311,7 @@ select {
   letter-spacing: 0;
 }
 .explorer {
-  margin-top: 23px;
+  margin-top: 14px;
 }
 .explorer-nav {
   display: flex;
@@ -439,7 +439,7 @@ select {
   font-size: 10px;
 }
 .preview-footer {
-  padding: 10px 1px;
+  padding: 6px 1px;
 }
 .preview-footer > span:first-child {
   display: flex;
@@ -457,7 +457,7 @@ select {
 .studio-footer {
   padding: 27px 0 16px;
   border-top: 1px solid var(--line);
-  margin-top: 20px;
+  margin-top: 12px;
 }
 .focus-mode {
   padding: 0 10px;
@@ -665,7 +665,7 @@ select {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 .section-head h3 {
   font-size: 14px;
@@ -753,7 +753,7 @@ select {
   gap: 7px;
   font-size: 12px;
   font-weight: 500;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 .required-label {
   position: absolute;
@@ -766,7 +766,7 @@ select {
 .field-hint,
 .field-error {
   font-size: 11px;
-  margin: -10px 0 18px !important;
+  margin: -10px 0 12px !important;
 }
 .themed-preview .field-error {
   color: var(--bad);
@@ -775,7 +775,7 @@ select {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  padding: 10px 12px;
+  padding: 6px 12px;
   border-radius: var(--radius-panel);
   font-size: 12px;
   line-height: 1.7;
@@ -813,7 +813,7 @@ select {
   margin-top: 8px;
 }
 .facts {
-  margin: 24px 0;
+  margin: 14px 0;
 }
 .facts > div {
   display: flex;
@@ -871,7 +871,7 @@ select {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  padding: 12px 12px;
+  padding: 8px 12px;
   border-bottom: 1px solid var(--line);
   background: var(--raise);
   position: sticky;
@@ -900,14 +900,14 @@ select {
 }
 .modal-actions:only-child {margin-top:0;}
 .form-intro {
-  margin-bottom: 24px !important;
+  margin-bottom: 14px !important;
   font-size: 13px;
   line-height: 1.7;
 }
 .project-detail-title > span.muted {
   display: block;
   font-size: 11px;
-  margin: 18px 0 8px;
+  margin: 12px 0 8px;
 }
 .project-detail-title h3 {
   font-size: 26px;
@@ -917,7 +917,7 @@ select {
 }
 .project-detail-title p {
   font-size: 13px;
-  margin-bottom: 24px;
+  margin-bottom: 14px;
 }
 .detail-update {
   display: flex;
@@ -962,7 +962,7 @@ select {
   margin-top: 4px;
 }
 .command-search {
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 .command-results {
   display: flex;
@@ -974,7 +974,7 @@ select {
   align-items: center;
   gap: 12px;
   border: 0;
-  padding: 12px 8px;
+  padding: 8px 8px;
   border-radius: var(--radius-sm);
   text-align: left;
   font-size: 13px;
@@ -989,7 +989,7 @@ select {
   color: var(--dim);
 }
 .command-hint {
-  margin-top: 18px !important;
+  margin-top: 12px !important;
   font-size: 11px;
 }
 .toast {
@@ -1002,7 +1002,7 @@ select {
   color: var(--ink);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-pop);
-  padding: 10px 12px;
+  padding: 6px 12px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1070,7 +1070,7 @@ select {
   display: flex;
   gap: 10px;
   align-items: center;
-  padding: 10px 12px;
+  padding: 6px 12px;
   text-align: left;
   border: 0;
   font-size: 11px;
@@ -1089,7 +1089,7 @@ select {
 .sidebar-rule {
   height: 1px;
   background: var(--line);
-  margin: 22px 12px;
+  margin: 14px 12px;
 }
 .workspace-navigation {
   display: flex;
@@ -1102,7 +1102,7 @@ select {
   align-items: center;
   gap: 10px;
   border: 0;
-  padding: 10px 12px;
+  padding: 6px 12px;
   text-align: left;
   font-size: 11px;
   border-radius: var(--radius-sm);
@@ -1133,7 +1133,7 @@ select {
   display: flex;
   flex-direction: column;
   gap: 3px;
-  margin-top: 32px;
+  margin-top: 20px;
 }
 .nav-group-label {
   font-size: 10px;
@@ -1173,7 +1173,7 @@ select {
   display: flex;
   gap: 9px;
   align-items: center;
-  padding: 12px 12px;
+  padding: 8px 12px;
   border: 0;
   color: var(--navInk);
   font-size: 11px;
@@ -1182,7 +1182,7 @@ select {
   display: flex;
   align-items: center;
   gap: 9px;
-  padding: 12px 6px;
+  padding: 8px 6px;
   border: 0;
   border-top: 1px solid var(--line);
   width: 100%;
@@ -1280,7 +1280,7 @@ select {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 30px;
+  margin-bottom: 18px;
 }
 .page-context {
   color: var(--dim);
@@ -1298,7 +1298,7 @@ select {
   line-height: 1.6;
 }
 .page-heading > .btn {
-  margin-top: 20px;
+  margin-top: 12px;
 }
 .summary-strip {
   display: grid;
@@ -1306,7 +1306,7 @@ select {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   padding: 12px 0;
-  margin-bottom: 28px;
+  margin-bottom: 16px;
 }
 .summary-item {
   padding: 0 12px;
@@ -1359,11 +1359,11 @@ select {
   display: flex;
   overflow: hidden;
   min-height: 192px;
-  margin-bottom: 30px;
+  margin-bottom: 18px;
   color:var(--link,var(--accent));
 }
 .priority-copy {
-  padding: 12px 12px;
+  padding: 8px 12px;
   flex: 1;
   min-width: 0;
 }
@@ -1387,7 +1387,7 @@ select {
 .priority p {
   font-size: 10px;
   line-height: 1.7;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 .priority .btn {
   background: var(--raise);
@@ -1423,7 +1423,7 @@ select {
   opacity: 0.8;
 }
 .projects-section {
-  margin-bottom: 28px;
+  margin-bottom: 16px;
 }
 .project-table {
   border-collapse: separate;
@@ -1448,7 +1448,7 @@ select {
   padding-right: 0;
 }
 .project-table td {
-  padding: 10px 10px;
+  padding: 6px 10px;
   border-bottom: 1px solid var(--line);
   font-size: 11px;
 }
@@ -1571,7 +1571,7 @@ select {
   padding-left: 12px;
 }
 .schedule .section-head {
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 .schedule .section-head h3 {
   font-size: 12px;
@@ -1580,7 +1580,7 @@ select {
   display: flex;
   gap: 5px;
   justify-content: space-between;
-  margin-bottom: 19px;
+  margin-bottom: 12px;
 }
 .week-days button {
   display: flex;
@@ -1620,7 +1620,7 @@ select {
 .schedule-date {
   font-size: 9px;
   color: var(--dim);
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 .agenda-item {
   display: flex;
@@ -1687,7 +1687,7 @@ select {
   color: var(--ok);
 }
 .agents-glance {
-  margin-top: 27px;
+  margin-top: 16px;
   padding-top: 12px;
   border-top: 1px solid var(--line);
 }
@@ -1703,7 +1703,7 @@ select {
 .agents-glance > p {
   font-size: 10px;
   line-height: 1.7;
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 .agent-glance-row {
   display: flex;
@@ -1748,8 +1748,8 @@ select {
   font-size: 10px;
 }
 .knowledge-glance {
-  margin-top: 25px;
-  padding: 12px 12px;
+  margin-top: 16px;
+  padding: 8px 12px;
   background: var(--ground);
   border: 1px solid var(--line);
   width: 100%;
@@ -1810,7 +1810,7 @@ select {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 8px 0 16px;
+  margin: 8px 0 10px;
 }
 .filter-bar .search-field {
   flex: 1;
@@ -1839,7 +1839,7 @@ select {
 .result-count {
   font-size: 10px;
   color: var(--dim);
-  margin: 18px 0 25px;
+  margin: 12px 0 16px;
 }
 .project-list .project-table td {
   padding-top: 10px;
@@ -1880,7 +1880,7 @@ select {
   display: block;
   font-size: 10px;
   color: var(--dim);
-  margin-top: 24px;
+  margin-top: 14px;
 }
 .project-card h3 {
   margin-top: 5px;
@@ -1889,14 +1889,14 @@ select {
 .project-card > p {
   font-size: 11px;
   margin-top: 6px;
-  margin-bottom: 25px;
+  margin-bottom: 16px;
 }
 .project-card footer {
   border-top: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 22px;
+  margin-top: 14px;
   padding-top: 10px;
   font-size: 10px;
   color: var(--dim);
@@ -1930,10 +1930,10 @@ select {
   flex-shrink: 0;
 }
 .activity-page > .section-head:not(:first-child) {
-  margin-top: 32px;
+  margin-top: 20px;
 }
 .system-health {
-  margin-top: 26px;
+  margin-top: 16px;
   padding-top: 12px;
   border-top: 1px solid var(--line);
 }
@@ -1984,14 +1984,14 @@ select {
   box-shadow: var(--shadow-surface);
 }
 .agent-list {
-  padding: 10px 12px;
+  padding: 6px 12px;
   background: var(--ground);
   border-right: 1px solid var(--line);
   display: flex;
   flex-direction: column;
 }
 .agent-list > .search-field {
-  margin: 0 4px 24px;
+  margin: 0 4px 14px;
   font-size: 11px;
 }
 .agent-list-caption {
@@ -2009,7 +2009,7 @@ select {
   gap: 10px;
   text-align: left;
   border: 1px solid transparent;
-  padding: 10px 8px;
+  padding: 6px 8px;
   border-radius: var(--radius-sm);
   margin-bottom: 5px;
 }
@@ -2163,7 +2163,7 @@ select {
   margin-bottom: 10px;
 }
 .agent-steps {
-  margin: 26px 0;
+  margin: 16px 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -2199,7 +2199,7 @@ select {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-top: 25px;
+  margin-top: 16px;
   border-top: 1px solid var(--line);
   padding-top: 10px;
 }
@@ -2243,16 +2243,16 @@ select {
   color: var(--dim);
   padding-left: 12px;
   line-height: 2;
-  margin: 20px 0;
+  margin: 12px 0;
 }
 .result-title {
   font-size: 23px !important;
-  margin: 24px 0 16px;
+  margin: 14px 0 10px;
 }
 .modal-body > .result-title ~ p {
   font-size: 13px;
   line-height: 1.8;
-  margin-bottom: 16px;
+  margin-bottom: 10px;
 }
 .no-results {
   font-size: 11px;
@@ -2274,12 +2274,12 @@ select {
 }
 .knowledge-tree > h3 {
   font-size: 12px;
-  margin: 0 7px 15px;
+  margin: 0 7px 10px;
 }
 .knowledge-tree .search-field {
   padding: 0 8px;
   min-height: 33px;
-  margin: 0 3px 25px;
+  margin: 0 3px 16px;
 }
 .tree-label {
   font-size: 9px;
@@ -2306,7 +2306,7 @@ select {
   background: var(--sunken);
 }
 .library-note {
-  padding: 12px 7px;
+  padding: 8px 7px;
   margin-top: auto;
   color: var(--dim);
 }
@@ -2314,7 +2314,7 @@ select {
   font-size: 19px;
   font-family: var(--font-display);
   line-height: 1.4;
-  margin: 16px 0 10px;
+  margin: 10px 0 10px;
   color: var(--ink);
   letter-spacing: 0;
 }
@@ -2336,7 +2336,7 @@ select {
 .document-symbol {
   display: inline-flex;
   color:var(--link,var(--accent));
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 .doc-title h2 {
   font-size: 33px;
@@ -2355,7 +2355,7 @@ select {
   font-size: 9px;
   padding: 10px 0;
   border-bottom: 1px solid var(--line);
-  margin-bottom: 25px;
+  margin-bottom: 16px;
   flex-wrap: wrap;
 }
 .doc-meta > span:first-child {
@@ -2389,7 +2389,7 @@ select {
 .doc-prose p {
   font-size: 12px;
   line-height: 1.85;
-  margin-bottom: 19px;
+  margin-bottom: 12px;
 }
 .doc-prose .doc-lead {
   font-size: 13px;
@@ -2410,9 +2410,9 @@ select {
   line-height: 1.9;
 }
 .doc-prose blockquote {
-  margin: 26px 0;
+  margin: 16px 0;
   border-left: 2px solid var(--accent);
-  padding: 10px 10px;
+  padding: 6px 10px;
   font-size: 17px;
   line-height: 1.6;
   font-family: var(--font-display);
@@ -2420,12 +2420,12 @@ select {
   letter-spacing: 0;
 }
 .doc-prose section {
-  scroll-margin-top: 20px;
+  scroll-margin-top: 12px;
 }
 .doc-process {
   display: flex;
   flex-direction: column;
-  margin: 20px 0;
+  margin: 12px 0;
   gap: 12px;
 }
 .doc-process > div {
@@ -2495,7 +2495,7 @@ select {
 }
 .doc-feedback {
   border-top: 1px solid var(--line);
-  margin-top: 28px;
+  margin-top: 16px;
   padding-top: 10px;
   display: flex;
   gap: 8px;
@@ -2597,7 +2597,7 @@ select {
   padding-top: 35px;
 }
 [data-direction="edition"] .page-heading {
-  margin-bottom: 30px;
+  margin-bottom: 18px;
 }
 [data-direction="edition"] .page-heading .page-context {
   display: none;
@@ -2619,7 +2619,7 @@ select {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   padding: 12px 0;
-  margin-bottom: 32px;
+  margin-bottom: 20px;
 }
 .edition-lead .priority {
   margin: 0;
@@ -2630,7 +2630,7 @@ select {
   border-radius: 0;
 }
 .edition-lead .priority-copy {
-  padding: 12px 12px;
+  padding: 8px 12px;
 }
 .edition-lead .priority h3 {
   font-size: 29px;
@@ -2802,7 +2802,7 @@ select {
   padding: 10px;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  margin-bottom: 22px;
+  margin-bottom: 14px;
 }
 [data-direction="instrument"] .summary-item strong {
   font-size: 30px;
@@ -2820,7 +2820,7 @@ select {
 }
 [data-direction="instrument"] .priority {
   min-height: 170px;
-  margin-bottom: 22px;
+  margin-bottom: 14px;
   background: var(--raise);
   border-color: var(--line);
   border-left: 3px solid var(--accent);
@@ -2829,7 +2829,7 @@ select {
   font-size: 22px;
 }
 [data-direction="instrument"] .priority-copy {
-  padding: 12px 12px;
+  padding: 8px 12px;
 }
 [data-direction="instrument"] .priority-art {
   width: 140px;
@@ -2854,10 +2854,10 @@ select {
   border-radius: var(--radius-sm);
 }
 [data-direction="instrument"] .projects-section {
-  margin-bottom: 22px;
+  margin-bottom: 14px;
 }
 [data-direction="instrument"] .project-table td {
-  padding: 12px 7px;
+  padding: 8px 7px;
 }
 [data-direction="instrument"] .project-table td:first-child {
   padding-left: 0;
@@ -2887,14 +2887,14 @@ select {
   font-size: 10px;
 }
 [data-direction="instrument"] .agents-glance {
-  margin-top: 22px;
+  margin-top: 14px;
 }
 [data-direction="instrument"] .knowledge-glance {
   background: var(--raise);
-  margin-top: 22px;
+  margin-top: 14px;
 }
 [data-direction="instrument"] .system-health {
-  margin-top: 22px;
+  margin-top: 14px;
 }
 [data-direction="instrument"] .project-list,
 [data-direction="instrument"] .task-page,
@@ -2929,14 +2929,14 @@ select {
   gap: 50px;
   padding-bottom: 34px;
   border-bottom: 1px solid var(--line);
-  margin-bottom: 34px;
+  margin-bottom: 20px;
 }
 .system-page-heading > div:first-child {
   max-width: 660px;
 }
 .system-page-heading h2 {
   font-size: 36px;
-  margin-bottom: 14px;
+  margin-bottom: 10px;
   font-weight: var(--weight-heading,500);
 }
 .system-page-heading p {
@@ -2967,7 +2967,7 @@ select {
   border-bottom: 1px solid var(--line);
 }
 .foundation-section > .section-head {
-  margin-bottom: 24px;
+  margin-bottom: 14px;
 }
 .foundation-section > .section-head h3 {
   font-family: var(--font-sans);
@@ -3028,7 +3028,7 @@ select {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
-  margin-top: 25px;
+  margin-top: 16px;
   border-top: 1px solid var(--line);
   padding-top: 12px;
 }
@@ -3068,7 +3068,7 @@ select {
   font-size: 9px;
 }
 .contrast-strip {
-  margin-top: 22px;
+  margin-top: 14px;
   background: var(--ground);
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
@@ -3076,7 +3076,7 @@ select {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 10px 12px;
+  padding: 6px 12px;
   font-size: 10px;
   color: var(--dim);
   flex-wrap: wrap;
@@ -3098,7 +3098,7 @@ select {
   gap: 44px;
 }
 .type-hero {
-  padding: 12px 16px;
+  padding: 8px 16px;
   background: var(--ground);
   border-radius: var(--radius-panel);
 }
@@ -3121,7 +3121,7 @@ select {
   line-height: 1.2;
   letter-spacing: 0;
   color: var(--ink);
-  margin-bottom: 30px;
+  margin-bottom: 18px;
 }
 .type-glyphs {
   font-size: 12px;
@@ -3155,7 +3155,7 @@ select {
 .font-pairing {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  margin-top: 20px;
+  margin-top: 12px;
   gap: 10px;
   font-size: 10px;
 }
@@ -3175,7 +3175,7 @@ select {
   display: flex;
   gap: 10px;
   align-items: flex-start;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 .spacing-scale > div {
   display: flex;
@@ -3307,7 +3307,7 @@ select {
 .foundation-note {
   font-size: 12px;
   line-height: 1.8;
-  margin-top: 20px !important;
+  margin-top: 12px !important;
 }
 .system-download {
   padding: 12px;
@@ -3340,7 +3340,7 @@ select {
   background: var(--raise);
 }
 .component-section .section-head {
-  margin-bottom: 25px;
+  margin-bottom: 16px;
 }
 .component-section .section-head h3 {
   font-family: var(--font-sans);
@@ -3359,11 +3359,11 @@ select {
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  margin: 16px 0;
+  margin: 10px 0;
 }
 .component-note {
   border-top: 1px solid var(--line);
-  margin-top: 25px;
+  margin-top: 16px;
   padding-top: 12px;
   font-size: 11px;
   line-height: 1.7;
@@ -3381,7 +3381,7 @@ select {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 25px;
+  margin-bottom: 16px;
   position: relative;
   cursor: pointer;
 }
@@ -3450,7 +3450,7 @@ select {
   align-items: center;
   flex-wrap: wrap;
   font-size: 11px;
-  margin: 20px 0;
+  margin: 12px 0;
 }
 .choice-row label {
   display: flex;
@@ -3462,7 +3462,7 @@ select {
   border: 0;
   border-top: 1px solid var(--line);
   padding: 10px 0 0;
-  margin: 20px 0 0;
+  margin: 12px 0 0;
   display: flex;
   gap: 10px;
   font-size: 11px;
@@ -3510,7 +3510,7 @@ select {
   margin-top: 10px !important;
 }
 .status-specimens {
-  margin: 20px 0;
+  margin: 12px 0;
 }
 .removable-tag,
 .quiet-tag {
@@ -3545,7 +3545,7 @@ select {
 .skeleton-demo > div {
   display: flex;
   gap: 10px;
-  margin-bottom: 19px;
+  margin-bottom: 12px;
   align-items: center;
 }
 .skeleton-demo > div > span:first-child {
@@ -3590,7 +3590,7 @@ select {
 .mini-modal > span:first-child {
   font-size: 11px;
   display: block;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 .mini-line {
   display: block;
@@ -3606,7 +3606,7 @@ select {
   display: flex;
   justify-content: flex-end;
   gap: 6px;
-  margin-top: 22px;
+  margin-top: 14px;
 }
 .mini-modal i {
   width: 45px;
@@ -3706,7 +3706,7 @@ select {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-top: 16px;
+  margin-top: 10px;
   border-top: 1px solid var(--line);
   padding-top: 12px;
 }
@@ -4003,7 +4003,7 @@ select {
     font-size: 20px;
   }
   .project-table td {
-    padding: 10px 7px;
+    padding: 6px 7px;
   }
   .project-name {
     gap: 8px;
@@ -4113,7 +4113,7 @@ select {
     padding: 12px;
   }
   [data-direction="instrument"] .project-table td {
-    padding: 10px 5px;
+    padding: 6px 5px;
   }
   [data-direction="instrument"] .project-name strong {
     font-size: 10px;
@@ -4292,7 +4292,7 @@ select {
     gap: 10px;
   }
   .direction-card {
-    padding: 10px 10px;
+    padding: 6px 10px;
     min-height: 125px;
     border-radius: var(--radius-panel);
   }
@@ -4331,7 +4331,7 @@ select {
   }
   .workspace-page,
   .studio-page {
-    padding: 12px 12px;
+    padding: 8px 12px;
   }
   .page-heading h2 {
     font-size: 30px;
@@ -4374,7 +4374,7 @@ select {
     min-width: 390px;
   }
   .project-table td {
-    padding: 10px 7px;
+    padding: 6px 7px;
   }
   .project-table .date-cell,
   .project-table th:nth-child(3) {
@@ -4397,11 +4397,11 @@ select {
     box-shadow: var(--shadow-surface);
   }
   .agent-list {
-    padding: 12px 8px;
+    padding: 8px 8px;
   }
   .agent-list-item {
     gap: 8px;
-    padding: 12px 7px;
+    padding: 8px 7px;
   }
   .agent-list-item strong {
     font-size: 10px;
@@ -4690,7 +4690,7 @@ select {
   [data-direction="edition"] .knowledge-tree {
     border-right: 0;
     border-bottom: 1px solid var(--line);
-    padding: 10px 12px;
+    padding: 6px 12px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 5px 10px;
@@ -4832,7 +4832,7 @@ select {
     font-size: 130px;
   }
   .type-hero > p {
-    margin: 20px 0 14px;
+    margin: 12px 0 10px;
     font-size: 28px;
   }
   .type-glyphs {
@@ -4914,7 +4914,7 @@ select {
     height: 4px;
   }
   .studio-intro {
-    margin: 25px 0 20px;
+    margin: 16px 0 12px;
   }
   .studio-intro h1 {
     font-size: 26px;
@@ -4930,7 +4930,7 @@ select {
     gap: 7px;
   }
   .direction-card {
-    padding: 12px 10px;
+    padding: 8px 10px;
     min-height: 112px;
     border-radius: var(--radius-panel);
   }
@@ -4968,7 +4968,7 @@ select {
     height: 11px;
   }
   .explorer {
-    margin-top: 15px;
+    margin-top: 10px;
   }
   .explorer-nav {
     height: 45px;
@@ -5067,7 +5067,7 @@ select {
     align-items: flex-start;
     gap: 10px;
     flex-wrap: wrap;
-    margin-bottom: 24px;
+    margin-bottom: 14px;
   }
   .page-heading h2 {
     font-size: 28px;
@@ -5118,10 +5118,10 @@ select {
   }
   .priority {
     min-height: 190px;
-    margin-bottom: 26px;
+    margin-bottom: 16px;
   }
   .priority-copy {
-    padding: 10px 12px;
+    padding: 6px 12px;
   }
   .priority h3 {
     font-size: 21px;
@@ -5152,7 +5152,7 @@ select {
   }
   .section-head {
     gap: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
   }
   .section-head h3 {
     font-size: 13px;
@@ -5170,7 +5170,7 @@ select {
     font-size: 9px;
   }
   .project-table td {
-    padding: 12px 8px;
+    padding: 8px 8px;
   }
   .project-table td:nth-child(4),
   .project-table th:nth-child(4) {
@@ -5271,7 +5271,7 @@ select {
     height: 26px;
   }
   .knowledge-glance {
-    padding: 10px 12px;
+    padding: 6px 12px;
     border-radius: var(--radius-panel);
     background-color: var(--raise);
     background-image: var(--surface-gradient);
@@ -5290,7 +5290,7 @@ select {
     width: 16px;
   }
   .app-bottom {
-    padding: 10px 12px;
+    padding: 6px 12px;
     font-size: 8px;
   }
   .app-bottom > span:last-child {
@@ -5365,7 +5365,7 @@ select {
     display: none;
   }
   .agent-detail-head {
-    padding: 12px 12px;
+    padding: 8px 12px;
     flex-wrap: wrap;
     gap: 12px;
   }
@@ -5407,7 +5407,7 @@ select {
     min-height: 30px;
   }
   .agent-detail-body {
-    padding: 12px 12px;
+    padding: 8px 12px;
   }
   .agent-steps p {
     font-size: 11px;
@@ -5426,7 +5426,7 @@ select {
   }
   .knowledge-tree,
   [data-direction="edition"] .knowledge-tree {
-    padding: 10px 12px;
+    padding: 6px 12px;
     gap: 5px 10px;
   }
   .knowledge-tree > button {
@@ -5436,7 +5436,7 @@ select {
   }
   .reading-page,
   [data-direction="edition"] .reading-page {
-    padding: 12px 10px;
+    padding: 8px 10px;
   }
   .doc-title h2 {
     font-size: 30px;
@@ -5497,7 +5497,7 @@ select {
     padding: 12px;
   }
   .modal-head {
-    padding: 12px 12px;
+    padding: 8px 12px;
     background-color: var(--raise);
     background-image: var(--chrome-subtle-gradient);
     border-color: var(--chrome-divider);
@@ -5511,7 +5511,7 @@ select {
   .toast {
     font-size: 11px;
     line-height: 1.6;
-    padding: 12px 10px;
+    padding: 8px 10px;
     bottom: 16px;
     background: var(--raise);
     color: var(--ink);
@@ -5521,13 +5521,13 @@ select {
   .edition-lead {
     padding: 10px 0;
     gap: 12px;
-    margin-bottom: 27px;
+    margin-bottom: 16px;
   }
   .edition-lead .priority-art {
     width: 65px;
   }
   .edition-lead .priority-copy {
-    padding: 10px 12px;
+    padding: 6px 12px;
   }
   .edition-lead .priority h3 {
     font-size: 27px;
@@ -5563,7 +5563,7 @@ select {
     gap: 5px;
   }
   [data-direction="edition"] .app-topbar {
-    padding: 10px 12px;
+    padding: 6px 12px;
     height: auto;
     min-height: 90px;
     align-items: flex-start;
@@ -5576,7 +5576,7 @@ select {
     margin-top: 2px;
   }
   [data-direction="edition"] .app-switcher {
-    margin: 16px 0 -4px;
+    margin: 10px 0 -4px;
     gap: 10px;
   }
   [data-direction="edition"] .app-switcher button {
@@ -5592,7 +5592,7 @@ select {
     right: 14px;
   }
   [data-direction="edition"] .workspace-page {
-    padding: 12px 12px;
+    padding: 8px 12px;
   }
   [data-direction="edition"] .page-heading h2 {
     font-size: 37px;
@@ -5619,7 +5619,7 @@ select {
     font-size: 13px;
   }
   [data-direction="instrument"] .summary-strip {
-    padding: 10px 12px;
+    padding: 6px 12px;
   }
   [data-direction="instrument"] .summary-item:nth-child(3) {
     padding-left: 0;
@@ -5631,7 +5631,7 @@ select {
     width: 70px;
   }
   [data-direction="instrument"] .priority-copy {
-    padding: 10px 12px;
+    padding: 6px 12px;
   }
   [data-direction="instrument"] .priority h3 {
     font-size: 21px;
@@ -5655,7 +5655,7 @@ select {
     padding: 14px 10px;
   }
   .system-page-heading {
-    margin-bottom: 28px;
+    margin-bottom: 16px;
     padding-bottom: 27px;
     gap: 12px;
   }
@@ -5671,7 +5671,7 @@ select {
   }
   .foundation-section {
     padding-bottom: 14px;
-    margin-bottom: 30px;
+    margin-bottom: 18px;
   }
   .foundation-section > .section-head h3 {
     font-size: 16px !important;
@@ -5723,7 +5723,7 @@ select {
   }
   .type-hero > p {
     font-size: 33px;
-    margin: 12px 0 20px;
+    margin: 12px 0 12px;
   }
   .type-glyphs {
     font-size: 11px;
@@ -5761,7 +5761,7 @@ select {
     border-radius: var(--radius-panel);
   }
   .component-section .section-head {
-    margin-bottom: 20px;
+    margin-bottom: 12px;
   }
   .component-section .section-head p {
     font-size: 11px;

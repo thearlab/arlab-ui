@@ -824,7 +824,7 @@ export function CardGrid({ children, trackMode = "fit" }) {
   return <div className="lib-card-grid" data-track-mode={trackMode}>{children}</div>;
 }
 /** @param {import('react').HTMLAttributes<HTMLDivElement> & {gap?:import('react').CSSProperties['gap']}} props */
-export function Stack({ children, gap = 16, className = '', style, ...props }) {
+export function Stack({ children, gap = 8, className = '', style, ...props }) {
   return (
     <div {...props} className={`lib-stack ${className}`} style={{gap,...style}}>
       {children}

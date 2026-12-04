@@ -10,7 +10,7 @@
 }
 .themed-preview .radio-group {
   display: block;
-  margin: 24px 0 0;
+  margin: 14px 0 0;
   padding: 12px 0 0;
 }
 .themed-preview .radio-group legend {
@@ -391,7 +391,7 @@
 }
 .dropdown-empty {
   font-size: 12px;
-  padding: 10px 12px;
+  padding: 6px 12px;
   text-align: center;
   color: var(--ink);
 }
@@ -543,7 +543,7 @@
 .app-sidebar.collapsed .sidebar-brand {
   justify-content: center;
   padding: 0;
-  margin-bottom: 32px;
+  margin-bottom: 20px;
 }
 .app-sidebar.collapsed .brand > span,
 .app-sidebar.collapsed .workspace-label,
@@ -559,7 +559,7 @@
   min-height: 28px;
 }
 .app-sidebar.collapsed .sidebar-rule {
-  margin: 20px 5px;
+  margin: 12px 5px;
 }
 .app-sidebar.collapsed .sidebar-secondary > button {
   font-size: 0;
@@ -647,7 +647,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin: 0 3px 18px;
+  margin: 0 3px 12px;
   grid-column: 1/-1;
 }
 .context-nav-head h3 {
@@ -662,7 +662,7 @@
   min-height: 29px;
 }
 .agent-list .context-nav-head {
-  margin: 0 4px 18px;
+  margin: 0 4px 12px;
 }
 .inspector.context-collapsed,
 .knowledge-page.context-collapsed {
@@ -670,7 +670,7 @@
 }
 .context-collapsed > .agent-list,
 .context-collapsed > .knowledge-tree {
-  padding: 10px 10px;
+  padding: 6px 10px;
   display: flex;
   flex-direction: column;
 }
@@ -709,7 +709,7 @@
   }
   .context-collapsed > .agent-list,
   .context-collapsed > .knowledge-tree {
-    padding: 12px 12px;
+    padding: 8px 12px;
   }
   .context-collapsed .context-nav-head {
     justify-content: space-between;
@@ -766,7 +766,7 @@
   display: flex;
   gap: 10px;
   align-items: center;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 .icon-tools > .search-field {
   flex: 1;
@@ -802,7 +802,7 @@
 }
 .icon-result-count {
   font-size: 11px;
-  margin: 0 0 16px !important;
+  margin: 0 0 10px !important;
 }
 .icon-grid {
   display: grid;
@@ -861,7 +861,7 @@
   background: var(--raise);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 .icon-inspector h3 {
   font-size: 18px;
@@ -876,7 +876,7 @@
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  margin: 22px 0;
+  margin: 14px 0;
 }
 .icon-optical-sizes > div {
   display: flex;
@@ -903,7 +903,7 @@
   padding: 10px;
   line-height: 1.8;
   overflow: auto;
-  margin: 15px 0;
+  margin: 10px 0;
 }
 .icon-inspector pre code {
   font-size: 11px;
@@ -924,7 +924,7 @@
 }
 .icon-guidance {
   border-top: 1px solid var(--line);
-  margin-top: 20px;
+  margin-top: 12px;
   padding-top: 12px;
 }
 .icon-guidance strong {
@@ -1107,7 +1107,7 @@
 }
 .file-drop-target {
   margin:0;
-  padding: 12px 12px;
+  padding: 8px 12px;
   background: var(--ground);
   border:0;
   border-radius:0;
@@ -1166,7 +1166,7 @@
   display: flex;
   gap: 7px;
   align-items: center;
-  padding: 10px 10px;
+  padding: 6px 10px;
   border-top: 1px solid var(--line);
   font-size: 10px;
   color: var(--dim);
@@ -1183,8 +1183,8 @@
   padding: 3px;
 }
 .selected-file {
-  margin: 0 18px 16px;
-  padding: 12px 10px;
+  margin: 0 12px 10px;
+  padding: 8px 10px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1239,7 +1239,7 @@
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  margin: 0 18px 16px;
+  margin: 0 12px 10px;
   font-size: 11px;
   line-height: 1.7;
   color: var(--bad);
@@ -1249,7 +1249,7 @@
 }
 @media (max-width: 559px) {
   .file-card-head {
-    padding: 12px 10px;
+    padding: 8px 10px;
     gap: 10px;
   }
   .file-card-head .quiet-tag {
@@ -1257,7 +1257,7 @@
   }
   .file-drop-target {
     margin: 0 12px 12px;
-    padding: 12px 10px;
+    padding: 8px 10px;
   }
   .file-drop-target .btn {
     margin-left: 57px;
@@ -1270,12 +1270,12 @@
     font-size: 11px;
   }
   .file-card-foot {
-    padding: 10px 10px;
+    padding: 6px 10px;
     font-size: 10px;
   }
   .selected-file {
     margin: 0 12px 12px;
-    padding: 10px 10px;
+    padding: 6px 10px;
   }
   .selected-file > div > span {
     font-size: 9px;
@@ -1289,7 +1289,7 @@
   }
 }
 .disclosure-card {
-  margin-top: 18px;
+  margin-top: 12px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
@@ -1351,11 +1351,11 @@
 .disclosure-content > p {
   font-size: 12px;
   line-height: 1.8;
-  margin-bottom: 17px;
+  margin-bottom: 10px;
 }
 .disclosure-content dl:not(.ct-facts) {
   margin: 0;
-  padding: 10px 10px;
+  padding: 6px 10px;
   background: var(--ground);
   border-radius: var(--radius-control);
 }
@@ -1395,7 +1395,7 @@
   align-items: center;
   color: var(--dim);
   font-size: 11px;
-  margin: 23px 0 6px;
+  margin: 14px 0 6px;
 }
 .system-summary strong {
   font-weight:var(--weight-semibold);
@@ -1412,7 +1412,7 @@
   line-height: 1.9;
 }
 .contour-intro {
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 .contour-intro h1 {
   font-size: 34px;
@@ -1837,7 +1837,7 @@
   .system-summary {
     gap: 12px;
     font-size: 9px;
-    margin-top: 20px;
+    margin-top: 12px;
   }
   .system-summary .summary-rule {
     height: 13px;
@@ -2086,7 +2086,7 @@
   color: var(--dim);
 }
 .app-sidebar .workspace-label {
-  margin-bottom: 17px;
+  margin-bottom: 10px;
 }
 .app-sidebar.collapsed .sidebar-section {
   padding: 10px 0;
@@ -2104,7 +2104,7 @@
 .knowledge-tree .tree-label {
   border-top: 1px solid var(--line);
   padding-top: 12px;
-  margin-top: 22px;
+  margin-top: 14px;
 }
 
 /* Every metric uses the same label, value and supporting-text rows. */
@@ -2115,7 +2115,7 @@
 .dashboard-metrics {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0 0 28px;
+  margin: 0 0 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background: var(--raise);
@@ -2161,7 +2161,7 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .dashboard-metric {
-    padding: 12px 10px;
+    padding: 8px 10px;
   }
   .dashboard-metric:nth-child(3) {
     border-left: 0;
@@ -2172,7 +2172,7 @@
 }
 @container workspace (max-width: 360px) {
   .dashboard-metric {
-    padding: 12px 10px;
+    padding: 8px 10px;
   }
   .dashboard-metric dt {
     font-size: 10px;
@@ -2207,7 +2207,7 @@
 }
 .app-sidebar.collapsed .sidebar-brand {
   justify-content: center;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 .app-sidebar.collapsed .sidebar-brand > .brand {
   display: none;
@@ -2248,7 +2248,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 12px 12px;
+  padding: 8px 12px;
   background: var(--raise);
   border-bottom: 1px solid var(--line);
 }
@@ -2315,7 +2315,7 @@
 }
 @media (max-width: 559px) {
   .layout-example-picker {
-    padding: 12px 12px;
+    padding: 8px 12px;
   }
   .layout-example-options {
     width: 100%;

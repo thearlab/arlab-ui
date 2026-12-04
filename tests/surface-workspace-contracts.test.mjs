@@ -45,6 +45,6 @@ test('Loading UI gradients animate independently while copy and reduced-motion m
 test('Workspace save footer has its own padded, responsive layout rather than toolbar geometry',()=>{
  const css=read('library.css');
  assert.match(css,/\.ct-save-bar \{box-sizing:border-box;width:100%;min-width:0;flex-shrink:0;display:grid/);
- assert.match(css,/padding:var\(--space-3\) var\(--space-6\)/);assert.match(css,/\.ct-save-bar-actions > \.btn \{width:100%/);
+ assert.match(css,/padding:var\(--space-2\) var\(--space-6\)/);assert.match(css,/\.ct-save-bar-actions > \.btn \{width:100%/);
  const source=read('library.jsx');assert.match(source,/ct-save-bar-actions/);
 });

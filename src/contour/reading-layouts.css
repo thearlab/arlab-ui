@@ -24,12 +24,12 @@
 .ct-document-content :is(p,ul,ol,pre,blockquote,table) {margin-block:var(--space-4);}
 .ct-document-content :is(ul,ol) {padding-left:var(--space-6);}.ct-document-content li {margin-block:var(--space-2);}.ct-document-content strong {font-weight:var(--weight-heading);color:var(--ink);}
 .ct-document-content a {color:var(--link,var(--accent));text-decoration-thickness:1px;text-underline-offset:3px;}
-.ct-document-content blockquote {border-left:2px solid var(--line);padding:var(--space-3) var(--space-5);background:var(--surface-hover);border-radius:var(--radius-control);}
+.ct-document-content blockquote {border-left:2px solid var(--line);padding:var(--space-2) var(--space-5);background:var(--surface-hover);border-radius:var(--radius-control);}
 .ct-document-content :not(pre)>code {font-family:var(--font-mono);font-size:var(--text-sm);background:var(--surface-hover);padding:var(--space-1) var(--space-2);border-radius:var(--radius-control);color:var(--ink);}
 .ct-document-content pre {padding:var(--space-5);background:var(--surface-hover);border:1px solid var(--line);border-radius:var(--radius-panel);overflow:auto;color:var(--ink);font:var(--weight-regular) var(--text-sm)/var(--leading-normal) var(--font-mono);}
 .ct-document-content pre code {font:inherit;}
 .ct-document-content table {display:block;max-width:100%;overflow:auto;border-collapse:collapse;font-size:var(--text-table);}
-.ct-document-content :is(th,td) {text-align:left;padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--line);vertical-align:top;}
+.ct-document-content :is(th,td) {text-align:left;padding:var(--space-2) var(--space-4);border-bottom:1px solid var(--line);vertical-align:top;}
 .ct-document-content th {color:var(--ink);font-weight:var(--weight-heading);background:var(--surface-hover);}
 .ct-document-content :is(img,video) {display:block;max-width:100%;max-height:480px;height:auto;width:auto;margin:var(--space-6) auto;object-fit:contain;border-radius:var(--radius-panel);}
 .ct-document-content img[role=button] {cursor:zoom-in;}.ct-document-content hr {border:0;border-top:1px solid var(--line);margin-block:var(--space-6);}

@@ -3,8 +3,8 @@
 .ct-infinite-scroll { min-height:0; }
 .ct-infinite-scroll > .scroll-viewport { height:100%; overflow-anchor:none; }
 .ct-infinite-table .ct-infinite-row { height:var(--ct-infinite-row-height); }
-.ct-infinite-table .ct-infinite-row > td { box-sizing:border-box; height:var(--ct-infinite-row-height); max-height:var(--ct-infinite-row-height); padding:7px 12px; }
-.ct-infinite-cell { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; max-height:var(--ct-infinite-cell-height); overflow:hidden; min-width:0; }
+.ct-infinite-table .ct-infinite-row > td { box-sizing:border-box; height:var(--ct-infinite-row-height); max-height:var(--ct-infinite-row-height); padding:4px 12px; }
+.ct-infinite-cell { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; line-height:1.35; max-height:var(--ct-infinite-cell-height); overflow:hidden; min-width:0; }
 .ct-infinite-cell[data-line-clamp="none"] {display:block;-webkit-line-clamp:unset;}
 .ct-infinite-table .ct-infinite-spacer > td { padding:0; border:0; line-height:0; }
 .ct-infinite-table .ct-infinite-spacer:hover { background:transparent; }
@@ -38,7 +38,7 @@
 .ct-data-table tbody tr[aria-selected="true"] td {background:var(--accent-soft);}
 .ct-data-table tbody tr[aria-selected="true"] .lib-text-link {color:var(--link);}
 
-.ct-table-selection-notice {flex-shrink:0;padding:var(--space-3) var(--space-4);border-bottom:var(--line-width) solid var(--line);background:var(--ground);color:var(--dim);font-size:var(--text-table-meta);}
+.ct-table-selection-notice {flex-shrink:0;padding:var(--space-2) var(--space-4);border-bottom:var(--line-width) solid var(--line);background:var(--ground);color:var(--dim);font-size:var(--text-table-meta);}
 .ct-data-table tbody tr[aria-selected="true"]:hover td {background:var(--accent-soft);}
 
 /* Compact control slots are inactive in a normal table. */
@@ -57,13 +57,13 @@
  .ct-data-table :is(th,td)[data-phone-hidden] {display:none;}
 }
 .ct-infinite-table .ct-infinite-group {height:var(--ct-infinite-row-height);}
-.ct-infinite-table .ct-infinite-group > th {box-sizing:border-box;height:var(--ct-infinite-row-height);padding:var(--space-3) var(--space-4);text-align:left;background:var(--ground);color:var(--dim);font-size:var(--text-table-meta);font-weight:var(--weight-medium);border-bottom:var(--line-width) solid var(--line);}
+.ct-infinite-table .ct-infinite-group > th {box-sizing:border-box;height:var(--ct-infinite-row-height);padding:var(--space-2) var(--space-4);text-align:left;background:var(--ground);color:var(--dim);font-size:var(--text-table-meta);font-weight:var(--weight-medium);border-bottom:var(--line-width) solid var(--line);}
 
 .ct-data-table > .ct-table-header > .ct-table-heading {justify-content:flex-start;}
 
 /* This zero-height overlay preserves fixed virtual row geometry, including when its
    real group row has been windowed out. The semantic group remains in the table. */
 .ct-infinite-pinned-group {position:sticky;height:0;z-index:2;pointer-events:none;min-width:100%;}
-.ct-infinite-pinned-group > div {box-sizing:border-box;display:flex;align-items:center;gap:var(--space-2);padding:var(--space-3) var(--space-4);background:var(--ground);border-bottom:var(--line-width) solid var(--line);font-size:var(--text-table-meta);font-weight:var(--weight-medium);color:var(--dim);}
+.ct-infinite-pinned-group > div {box-sizing:border-box;display:flex;align-items:center;gap:var(--space-2);padding:var(--space-2) var(--space-4);background:var(--ground);border-bottom:var(--line-width) solid var(--line);font-size:var(--text-table-meta);font-weight:var(--weight-medium);color:var(--dim);}
 .ct-infinite-pinned-group > div > span:last-child {color:var(--dim);font-variant-numeric:tabular-nums;}
 .ct-infinite-table[data-sticky-groups] thead th {z-index:3;}

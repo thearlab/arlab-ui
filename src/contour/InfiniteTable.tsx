@@ -29,7 +29,7 @@ export interface InfiniteTableBaseProps<Row extends Record<string, unknown>> ext
   variant?: 'contained' | 'flush';
   sortIndicators?:'all'|'active'|'none';
   /** Fixed geometry is required. Cells default to two lines; columns may set lineClamp.
-   * Custom cells must fit within rowHeight - 16 pixels. Minimum 44. */
+   * Custom cells must fit within rowHeight - 8 pixels. Default 44 (two lines), minimum 28 (one line). */
   rowHeight?: number;
   /** Insert headings for contiguous groups. Records retain local sort or server order.
    * Group headings share rowHeight, so virtualization remains bounded and predictable. */
@@ -87,7 +87,7 @@ export function infiniteTableWindow(count: number, scrollTop: number, viewportHe
  */
 export function InfiniteTable<Row extends Record<string, unknown>>(props: InfiniteTableProps<Row>) {
   const { columns, rows, rowKey, title = 'Records', header, headerActions, search, footerActions, fill = false, height = 480, variant = 'contained', loading = false, emptyMessage = 'No results match these filters.', filterKey } = props;
-  const rowHeight = positiveInteger(props.rowHeight, 64, 44);
+  const rowHeight = positiveInteger(props.rowHeight, 44, 28);
   const overscan = positiveInteger(props.overscan, 6, 0);
   const chunkSize = positiveInteger(props.chunkSize, 50, 1);
   const remote = props.mode === 'remote';
@@ -223,7 +223,7 @@ export function InfiniteTable<Row extends Record<string, unknown>>(props: Infini
   const total = props.mode === 'remote' ? props.totalCount ?? (props.hasMore ? -1 : rows.length) : rows.length;
   const accessibleTotal = props.groupBy === undefined ? (total < 0 ? -1 : total + 1) : remote && more ? -1 : allEntries.length + 1;
   const colspan = Math.max(1, visibleColumns.length);
-  const style = { '--ct-infinite-row-height': `${rowHeight}px`, '--ct-infinite-cell-height': `${rowHeight - 16}px` } as CSSProperties;
+  const style = { '--ct-infinite-row-height': `${rowHeight}px`, '--ct-infinite-cell-height': `${rowHeight - 8}px` } as CSSProperties;
   return <div ref={root} className="ct-data-table ct-infinite-table" data-variant={variant} data-fill={fill||undefined} data-sticky-groups={props.stickyGroups||undefined} style={style} aria-busy={loading || loadingMore}>
     {props.showHeader !== false && <TableHeader showCount={props.showCount} countLabel={props.countLabel} formatCount={props.formatCount} searchWidth={props.searchWidth} title={title} header={header} headingId={headingId} count={total} loading={loading} search={search} actions={headerActions} condensedActions={props.condensedHeaderActions}/>}
     {!loading&&props.selectedRowKey!==undefined&&selectedIndex<0&&<div className="ct-table-selection-notice" role="status">{remote?'The open record is not among loaded results.':'The open record is outside these results.'}</div>}

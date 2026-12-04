@@ -9,14 +9,14 @@
 .ct-kanban-column[data-tone="warn"] { --ct-kanban-phase:var(--warn); }
 .ct-kanban-column[data-tone="bad"] { --ct-kanban-phase:var(--bad); }
 .ct-kanban-column[data-tone="info"] { --ct-kanban-phase:var(--info); }
-.ct-kanban-column-header { flex:none; display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-2); padding:var(--space-3); border-top:2px solid var(--ct-kanban-phase); border-bottom:1px solid var(--line); }
+.ct-kanban-column-header { flex:none; display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-1) var(--space-2); padding:var(--space-2) var(--space-3); border-top:2px solid var(--ct-kanban-phase); border-bottom:1px solid var(--line); }
 .ct-kanban-column-title { display:flex; align-items:center; gap:var(--space-2); flex:1; min-width:0; }
 .ct-kanban-column-title > h3 { font-size:var(--text-sm); font-weight:var(--weight-semibold); line-height:var(--leading-normal); margin:0; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .ct-kanban-count { color:var(--dim); font-size:var(--text-2xs); font-variant-numeric:tabular-nums; margin-left:auto; }
 .ct-kanban-column-header > p { flex-basis:100%; font-size:var(--text-xs); line-height:var(--leading-normal); color:var(--dim); margin:0; overflow-wrap:anywhere; }
 .ct-kanban-column-scroll { flex:1; min-height:0; }
 .ct-kanban-column-scroll > .scroll-viewport { height:100%; overscroll-behavior-y:contain; overscroll-behavior-x:auto; }
-.ct-kanban-card-list { display:flex; flex-direction:column; gap:var(--space-3); margin:0; padding:var(--space-3); list-style:none; }
+.ct-kanban-card-list { display:flex; flex-direction:column; gap:var(--space-2); margin:0; padding:var(--space-2); list-style:none; }
 .ct-kanban-card-slot { min-width:0; }
 .ct-kanban-card { min-width:0; transition:transform var(--dur-fast),opacity var(--dur-fast); }
 .ct-kanban-card > .ct-panel { transition:border-color var(--dur-fast); }
@@ -30,7 +30,7 @@
 .ct-kanban-card[data-lifted] { opacity:.45; transform:scale(.98); }
 .ct-kanban-card[data-settled] { animation:ct-kanban-settle 200ms ease-out; }
 .ct-kanban-insertion { min-height:3px; height:3px; background:var(--focus); margin:var(--space-1) 0; flex:none; }
-.ct-kanban-empty { min-height:100px; display:grid; place-items:center; text-align:center; padding:var(--space-4); border:1px dashed var(--line); border-radius:var(--radius-sm); color:var(--dim); font-size:var(--text-xs); line-height:var(--leading-normal); }
+.ct-kanban-empty { min-height:64px; display:grid; place-items:center; text-align:center; padding:var(--space-4); border:1px dashed var(--line); border-radius:var(--radius-sm); color:var(--dim); font-size:var(--text-xs); line-height:var(--leading-normal); }
 .ct-kanban-show-more { padding:0 var(--space-3) var(--space-3); }
 .ct-kanban-column[data-collapsed] { width:52px; flex-basis:52px; }
 .ct-kanban-column[data-collapsed] > .ct-kanban-column-header { flex-direction:column-reverse; flex-wrap:nowrap; padding-inline:var(--space-1); }
@@ -69,3 +69,20 @@
 
 /* The existing outer ScrollArea owns scrolling; the nested tabs retain intrinsic labels. */
 .ct-kanban-phone-tabs .detail-tabs {width:max-content;min-width:100%;max-width:none;overflow:visible;}
+/* Compact cards (plans/ui-density-responsive.md): a card is a short summary, so its panel, its stack and its rows sit close. */
+.ct-kanban-card > .ct-panel { --panel-padding:var(--space-2) var(--space-3); --panel-body-gap:var(--space-2); }
+.ct-kanban-card-content .lib-stack { gap:2px; }
+.ct-kanban-card-content :is(strong,h3,h4) { font-size:var(--text-sm); }
+.ct-kanban-card-content :is(span,p) { font-size:var(--text-xs); }
+.ct-kanban-card-content small { font-size:var(--text-2xs); color:var(--dim); }
+.ct-kanban-card-actions { min-height:0; }
+.ct-kanban-card-actions .icon-btn[data-button="icon"] { width:22px; min-width:22px; height:22px; min-height:22px; }
+@media (pointer:coarse) { .ct-kanban-card-actions .icon-btn[data-button="icon"] { width:var(--control-h-touch); min-width:var(--control-h-touch); height:var(--control-h-touch); min-height:var(--control-h-touch); } }
+/* With a mouse, the hover-only controls take no room: the handle floats in the card's corner, and the "Move to" menu (the
+   keyboard path; a mouse drags) appears while the card holds keyboard focus. Touch keeps both in the flow, always shown. */
+@media (hover:hover) {
+  .ct-kanban-card { position:relative; }
+  .ct-kanban-card .ct-kanban-card-actions { position:absolute; top:var(--space-1); right:var(--space-1); z-index:1; }
+  .ct-kanban-card .ct-panel-content > .dropdown { display:none; }
+  .ct-kanban-card:is(:focus-visible,:has(:focus-visible),[data-lifted]) .ct-panel-content > .dropdown { display:block; }
+}
