@@ -76,7 +76,7 @@ button.ct-rank-row[aria-selected="true"] .ct-ranked-copy strong { color:var(--li
 .ct-ranked-header { position:sticky; top:0; z-index:1; padding-block:var(--space-3); background:var(--raise); }
 .ct-ranked-list li + li { border-top:1px solid var(--line); }
 .ct-rank-row { min-height:52px; }
-.ct-ranked-list [data-density="compact"] .ct-rank-row { min-height:44px; gap:var(--space-1) var(--space-3); }
+.ct-ranked-list [data-density="compact"] .ct-rank-row { min-height:36px; gap:var(--space-1) var(--space-3); }
 .ct-ranked-list [data-bar-tone="quiet"] .ct-ranked-track > span { background:var(--dim); opacity:.4; }
 /* Accent remains a muted chart tint, never the action pink. */
 .ct-ranked-list [data-bar-tone="accent"] .ct-ranked-track > span { background:var(--chart-1); opacity:.55; }
@@ -90,7 +90,7 @@ a.ct-status-stat:hover, button.ct-status-stat:hover { background:var(--sunken); 
 .lib-stat-row:has(> .ct-status-stat) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:var(--space-3) var(--space-5); }
 .lib-stat-row > .ct-status-stat { display:grid; grid-template-rows:subgrid; grid-row:span 4; padding:var(--space-4); gap:var(--space-3); align-content:start; }
 @media (max-width:640px) {
- .ct-facet-list > button, .ct-facet-list[data-compact] > button { min-height:var(--control-h-touch); }
+ .ct-facet-list > button, .ct-facet-list[data-compact] > button { min-height:var(--control-h); }
 }
 
 .ct-list-dot[data-dept="strategy"] {background:var(--dept-strategy);}

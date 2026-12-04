@@ -99,10 +99,10 @@ export function SidebarShell({brand,toolName,navigation,children,account,help,he
     onRailCollapsedChange?.(next);
   };
   useEffect(()=>{
-    const key=(event:globalThis.KeyboardEvent)=>{if(event.key==='Escape')setTooltip(null);if((event.metaKey||event.ctrlKey)&&event.key==='\\'&&!event.altKey&&window.matchMedia('(min-width: 760px)').matches){event.preventDefault();if(hasSpaces)toggleRail();}};
+    const key=(event:globalThis.KeyboardEvent)=>{if(event.key==='Escape')setTooltip(null);if((event.metaKey||event.ctrlKey)&&event.key==='\\'&&!event.altKey&&window.matchMedia('(min-width: 1024px)').matches){event.preventDefault();if(hasSpaces)toggleRail();}};
     window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key);
   });
-  useEffect(()=>{const media=window.matchMedia('(min-width: 760px)');const close=()=>{if(media.matches)setDrawer(null);};media.addEventListener('change',close);return()=>media.removeEventListener('change',close);},[]);
+  useEffect(()=>{const media=window.matchMedia('(min-width: 1024px)');const close=()=>{if(media.matches)setDrawer(null);};media.addEventListener('change',close);return()=>media.removeEventListener('change',close);},[]);
   useEffect(()=>{
     const node=dialog.current;if(!node)return;
     if(!drawer){if(node.open)node.close();return;}

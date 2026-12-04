@@ -323,7 +323,7 @@
   display: grid;
   justify-items: center;
   gap: 8px;
-  padding: 24px;
+  padding: 18px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   color: var(--dim);
@@ -343,7 +343,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 16px;
-  padding: 20px;
+  padding: 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
@@ -490,7 +490,7 @@
 .themed-preview.ct-guided-tour .arlab-tour {
   position: fixed;
   width: min(340px, calc(100vw - 32px));
-  padding: 20px;
+  padding: 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
@@ -662,7 +662,7 @@
   justify-content: center;
 }
 .ct-media-drop {
-  padding: 24px;
+  padding: 18px;
   background: var(--ground);
   border-radius: var(--radius-panel);
   background-color: var(--raise);
@@ -927,7 +927,7 @@
 }
 
 .ct-media-drop.file-drop-target {
-  padding: 24px 17px;
+  padding: 18px 17px;
   margin: 0 18px 16px;
   gap: 15px;
 }
@@ -1045,7 +1045,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 18px 20px;
+  padding: 18px 14px;
   border-bottom: 1px solid var(--line);
   background-color: var(--raise);
   background-image: var(--chrome-subtle-gradient);
@@ -1083,7 +1083,7 @@
   font-size:var(--text-table-heading);
   font-weight:var(--weight-medium);
   color: var(--dim);
-  padding: 12px 16px;
+  padding: 8px 14px;
   border-bottom: 1px solid var(--line);
   background-image: var(--chrome-subtle-gradient);
   border-color: var(--chrome-divider);
@@ -1095,7 +1095,7 @@
   gap: 8px;
 }
 .ct-data-table td {
-  padding: 16px;
+  padding: 9px 14px;
   border-bottom: 1px solid var(--line);
   color: var(--ink);
   line-height: var(--leading-normal);
@@ -1115,7 +1115,7 @@
 .ct-data-table td small {
   display:block;
   color:var(--dim);
-  margin-top:var(--space-1);
+  margin-top:2px;
   font-size:var(--text-table-meta);
 }
 .ct-data-table > footer {

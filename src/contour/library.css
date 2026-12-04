@@ -152,7 +152,7 @@ textarea.lib-input {
   align-items: center;
   gap: 5px;
   padding: 7px 10px;
-  min-height: 34px;
+  min-height: 30px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
   background: var(--ground);
@@ -356,7 +356,7 @@ button.lib-row:hover {
 }
 .lib-stat {
   min-width: 0;
-  padding: 4px 24px;
+  padding: 4px 18px;
   display: flex;
   flex-direction: column;
   gap: 7px;
@@ -394,7 +394,7 @@ button.lib-row:hover {
   flex: 1;
 }
 .lib-collection-card {
-  padding: 23px;
+  padding: 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
@@ -413,7 +413,7 @@ button.lib-row:hover {
 }
 .lib-card-symbol {
   width: 43px;
-  height: 46px;
+  height: 38px;
   border: 1px solid var(--accent-line);
   color: var(--link);
   background: var(--accent-soft);
@@ -446,7 +446,7 @@ button.lib-row:hover {
   display: flex;
   align-items: center;
   gap: 14px;
-  padding: 22px;
+  padding: 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--ground);
@@ -648,7 +648,7 @@ button.lib-row:hover {
 .lib-confirm-strip {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 14px;
   justify-content: space-between;
   border: 1px solid var(--line);
   background: var(--ground);
@@ -672,9 +672,9 @@ button.lib-row:hover {
 .lib-field-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 30px;
+  gap: 22px;
   align-items: center;
-  padding: 22px 0;
+  padding: 16px 0;
 }
 .lib-field-row > div:first-child > strong {
   font-size: 13px;
@@ -689,7 +689,7 @@ button.lib-row:hover {
   width: 100%;
 }
 .lib-sheet-section {
-  padding: 22px 0;
+  padding: 16px 0;
   border-top: 1px solid var(--line);
 }
 .lib-sheet-section > h3 {
@@ -708,7 +708,7 @@ button.lib-row:hover {
   border-radius: var(--radius-panel);
   display: flex;
   align-items: flex-start;
-  gap: 20px;
+  gap: 14px;
   padding: 17px;
   background-color: var(--raise);
   background-image: var(--surface-gradient);
@@ -825,8 +825,8 @@ button.lib-row:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 24px;
-  padding-bottom: 22px;
+  gap: 18px;
+  padding-bottom: 16px;
 }
 .lib-pagebar h2 {
   font-size: 30px;
@@ -841,7 +841,7 @@ button.lib-row:hover {
   display: grid;
   align-items: start;
   grid-template-columns: minmax(0, 1.6fr) minmax(180px, 1fr);
-  gap: 20px;
+  gap: 14px;
 }
 .lib-card-grid {
   display: grid;
@@ -852,7 +852,7 @@ button.lib-row:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 14px;
   margin-bottom: 0;
   padding-block: var(--space-4);
 }
@@ -916,7 +916,7 @@ button.lib-row:hover {
   border-color: var(--accent-line);
 }
 .lib-shell > section {
-  padding: 23px;
+  padding: 16px;
   min-width: 0;
 }
 .lib-shell > section > h3 {
@@ -943,7 +943,7 @@ button.lib-row:hover {
 .lib-gate {
   max-width: 400px;
   margin: auto;
-  padding: 30px 10px;
+  padding: 22px 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1049,7 +1049,7 @@ button.lib-row:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 14px;
   padding: 10px 13px;
   margin-bottom: 12px;
   background: var(--accent-soft);
@@ -1135,7 +1135,7 @@ button.lib-row:hover {
   color: var(--link);
 }
 .lib-inspector > article {
-  padding: 23px;
+  padding: 16px;
   min-width: 0;
 }
 .lib-inspector > article > p {
@@ -1154,7 +1154,7 @@ button.lib-row:hover {
   display: flex;
   gap: 18px;
   position: relative;
-  padding-bottom: 25px;
+  padding-bottom: 18px;
 }
 .lib-timeline > li:last-child {
   padding-bottom: 0;
@@ -1266,7 +1266,7 @@ button.lib-row:hover {
   margin-bottom: 18px;
 }
 .lib-markdown ul {
-  padding-left: 21px;
+  padding-left: 16px;
   color: var(--dim);
 }
 .lib-markdown pre {
@@ -1306,7 +1306,7 @@ button.lib-row:hover {
 .demo-toc {
   display: grid;
   grid-template-columns: 140px 1fr;
-  gap: 30px;
+  gap: 22px;
 }
 .demo-toc section {
   margin-bottom: 30px;
@@ -1324,7 +1324,7 @@ button.lib-row:hover {
   height: 205px;
   display: flex;
   align-items: flex-end;
-  gap: 22px;
+  gap: 16px;
   justify-content: space-around;
   border-bottom: 1px solid var(--line);
   padding-bottom: 12px;
@@ -1389,7 +1389,7 @@ button.lib-row:hover {
 .lib-stacked {
   display: flex;
   gap: 3px;
-  height: 35px;
+  height: 30px;
   border-radius: var(--radius-xs);
   overflow: hidden;
   margin: 15px 0 20px;
@@ -1469,7 +1469,7 @@ button.lib-row:hover {
 }
 .calendar-dates > button {
   aspect-ratio: 1;
-  min-height: 35px;
+  min-height: 30px;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
   font-size: 12px;
@@ -1626,7 +1626,7 @@ button.lib-row:hover {
 }
 .avatar-demo {
   display: flex;
-  gap: 24px;
+  gap: 18px;
   flex-wrap: wrap;
 }
 .avatar-demo > div {
@@ -1639,7 +1639,7 @@ button.lib-row:hover {
   font-size: 12px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 14px;
   color: var(--dim);
 }
 .range-label > input {
@@ -1647,7 +1647,7 @@ button.lib-row:hover {
   flex: 1;
 }
 .demo-tab-panel {
-  padding: 23px 0;
+  padding: 16px 0;
 }
 .demo-tab-panel h4 {
   font-size: 15px;
@@ -1691,9 +1691,9 @@ button.lib-row:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 25px;
+  gap: 18px;
   border-bottom: 1px solid var(--line);
-  padding-bottom: 28px;
+  padding-bottom: 20px;
   margin-bottom: 28px;
 }
 .catalogue-heading h2 {
@@ -1708,14 +1708,14 @@ button.lib-row:hover {
 .catalogue-layout {
   display: grid;
   grid-template-columns: 215px minmax(0, 1fr);
-  gap: 32px;
+  gap: 24px;
 }
 .catalogue-nav {
   position: sticky;
   top: 24px;
   align-self: start;
   border-right: 1px solid var(--line);
-  padding-right: 22px;
+  padding-right: 16px;
   border-radius: var(--radius-panel);
   background-color: var(--raise);
   background-image: var(--surface-gradient);
@@ -1725,7 +1725,7 @@ button.lib-row:hover {
   box-shadow: var(--shadow-surface);
 }
 .catalogue-nav > .search-field {
-  min-height: 36px;
+  min-height: 30px;
   padding: 0 9px;
 }
 .catalogue-count {
@@ -1816,10 +1816,10 @@ button.lib-row:hover {
 .reference-preview-head {
   display: flex;
   justify-content: space-between;
-  gap: 20px;
+  gap: 14px;
   background: var(--ground);
   border-bottom: 1px solid var(--line);
-  padding: 12px 20px;
+  padding: 12px 14px;
   font-size: 10px;
   color: var(--dim);
   border-radius: var(--radius-lg) var(--radius-lg) 0 0;
@@ -1829,7 +1829,7 @@ button.lib-row:hover {
   font-weight: 500;
 }
 .reference-preview-body {
-  padding: 29px 24px;
+  padding: 29px 18px;
   min-height: 150px;
   display: flex;
   flex-direction: column;
@@ -1852,12 +1852,12 @@ button.lib-row:hover {
 .reference-facts {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 30px;
+  gap: 22px;
   margin-bottom: 30px;
 }
 .reference-facts > section {
   border-top: 1px solid var(--line);
-  padding-top: 22px;
+  padding-top: 16px;
 }
 .reference-facts h3,
 .reference-api h3,
@@ -1894,7 +1894,7 @@ button.lib-row:hover {
 }
 .reference-api {
   border-top: 1px solid var(--line);
-  padding-top: 24px;
+  padding-top: 18px;
   margin-bottom: 32px;
 }
 .reference-api > p {
@@ -1936,12 +1936,12 @@ button.lib-row:hover {
 }
 .reference-code {
   border-top: 1px solid var(--line);
-  padding-top: 24px;
+  padding-top: 18px;
   margin-bottom: 30px;
 }
 .reference-foot {
   border-top: 1px solid var(--line);
-  padding-top: 20px;
+  padding-top: 14px;
   display: flex;
   gap: 13px;
   align-items: center;
@@ -1952,14 +1952,14 @@ button.lib-row:hover {
   margin-left: auto;
 }
 .library-callout {
-  padding: 24px;
+  padding: 18px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--ground);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 18px;
   background-color: var(--raise);
   background-image: var(--surface-gradient);
   background-origin: padding-box,border-box;
@@ -1978,11 +1978,11 @@ button.lib-row:hover {
 }
 @media (max-width: 1100px) {
   .catalogue-page {
-    padding: 28px;
+    padding: 20px;
   }
   .catalogue-layout {
     grid-template-columns: 190px minmax(0, 1fr);
-    gap: 25px;
+    gap: 18px;
   }
   .catalogue-nav {
     padding-right: 18px;
@@ -1995,7 +1995,7 @@ button.lib-row:hover {
     box-shadow: var(--shadow-surface);
   }
   .reference-preview-body {
-    padding: 24px 20px;
+    padding: 18px 14px;
   }
   .lib-inspector {
     grid-template-columns: 180px minmax(0, 1fr);
@@ -2040,10 +2040,10 @@ button.lib-row:hover {
 @media (max-width: 899px) {
   .catalogue-layout {
     grid-template-columns: 170px minmax(0, 1fr);
-    gap: 23px;
+    gap: 16px;
   }
   .catalogue-page {
-    padding: 25px;
+    padding: 18px;
   }
   .catalogue-heading h2 {
     font-size: 27px;
@@ -2074,11 +2074,11 @@ button.lib-row:hover {
     font-size: 12px;
   }
   .reference-preview-body {
-    padding: 23px 17px;
+    padding: 16px 17px;
   }
   .reference-facts {
     grid-template-columns: 1fr;
-    gap: 22px;
+    gap: 16px;
   }
   .reference-api td {
     font-size: 11px;
@@ -2175,7 +2175,7 @@ button.lib-row:hover {
   .lib-stat-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 14px;
   }
   .lib-stat:nth-child(3) {
     padding-left: 0;
@@ -2233,7 +2233,7 @@ button.lib-row:hover {
   .catalogue-nav-items {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 14px;
     padding-right: 5px;
   }
   .catalogue-nav-items > div {
@@ -2244,7 +2244,7 @@ button.lib-row:hover {
   }
   .catalogue-nav-items button {
     font-size: 12px;
-    min-height: 35px;
+    min-height: 30px;
   }
   .catalogue-count {
     margin-bottom: 13px;
@@ -2253,7 +2253,7 @@ button.lib-row:hover {
     gap: 29px;
   }
   .reference-preview-body {
-    padding: 25px;
+    padding: 18px;
   }
   .reference-facts {
     grid-template-columns: 1fr 1fr;
@@ -2335,11 +2335,11 @@ button.lib-row:hover {
 }
 @media (max-width: 559px) {
   .catalogue-page {
-    padding: 24px 18px;
+    padding: 18px 18px;
   }
   .catalogue-heading {
     margin-bottom: 23px;
-    padding-bottom: 23px;
+    padding-bottom: 16px;
   }
   .catalogue-heading h2 {
     font-size: 26px;
@@ -2363,7 +2363,7 @@ button.lib-row:hover {
   }
   .catalogue-nav-items button {
     font-size: 11px;
-    min-height: 40px;
+    min-height: 32px;
     padding: 7px;
   }
   .catalogue-nav-items h3 {
@@ -2374,7 +2374,7 @@ button.lib-row:hover {
     font-size: 29px;
   }
   .reference-preview-body {
-    padding: 23px 15px;
+    padding: 16px 15px;
   }
   .reference-preview-head {
     padding: 12px 15px;
@@ -2382,7 +2382,7 @@ button.lib-row:hover {
   }
   .reference-facts {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 14px;
   }
   .reference-api td:first-child {
     width: 93px;
@@ -2403,19 +2403,19 @@ button.lib-row:hover {
     padding: 8px 10px;
   }
   .lib-input {
-    min-height: var(--control-h-touch);
+    min-height: var(--control-h);
     border-color: var(--chrome-line);
     background: var(--chrome-control-surface);
     background-image: var(--chrome-control-gradient);
     box-shadow: var(--chrome-control-shadow);
     transition: border-color var(--hover-duration) ease, box-shadow var(--hover-duration) ease, background-color var(--hover-duration) ease;
   }
-  .tag-input { min-height: var(--control-h-touch); border-color: var(--chrome-line); background: var(--chrome-control-surface); background-image: var(--chrome-control-gradient); box-shadow: var(--chrome-control-shadow); transition: border-color var(--hover-duration) ease, box-shadow var(--hover-duration) ease, background-color var(--hover-duration) ease; }
+  .tag-input { min-height: var(--control-h); border-color: var(--chrome-line); background: var(--chrome-control-surface); background-image: var(--chrome-control-gradient); box-shadow: var(--chrome-control-shadow); transition: border-color var(--hover-duration) ease, box-shadow var(--hover-duration) ease, background-color var(--hover-duration) ease; }
   .lib-choice {
-    min-height: 44px;
+    min-height: 36px;
   }
   .lib-pill-button {
-    min-height: 44px;
+    min-height: 36px;
   }
   .lib-filter-row > .search-field {
     flex-basis: 100%;
@@ -2453,7 +2453,7 @@ button.lib-row:hover {
   .lib-stat-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 14px;
   }
   .lib-stat:nth-child(3) {
     border: 0;
@@ -2474,7 +2474,7 @@ button.lib-row:hover {
     align-items: stretch;
   }
   .lib-app-switcher > button {
-    min-height: 44px;
+    min-height: 36px;
   }
   .lib-detail-header {
     align-items: flex-start;
@@ -2500,7 +2500,7 @@ button.lib-row:hover {
     margin-top: 14px;
   }
   .lib-copy-block .btn:not([data-button]) {
-    min-height: 36px;
+    min-height: 30px;
   }
   .lib-inspector {
     grid-template-columns: 1fr;
@@ -2518,7 +2518,7 @@ button.lib-row:hover {
     border-bottom: 1px solid var(--line);
   }
   .lib-inspector > article {
-    padding: 20px;
+    padding: 14px;
   }
   .lib-shell {
     grid-template-columns: 60px minmax(0, 1fr);
@@ -2545,10 +2545,10 @@ button.lib-row:hover {
     padding: 10px 0;
   }
   .lib-shell .icon-btn:not([data-button]) {
-    width: 34px;
-    height: 34px;
-    min-width: 34px;
-    min-height: 34px;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    min-height: 30px;
   }
   .lib-shell.folded {
     grid-template-columns: 1fr;
@@ -2577,14 +2577,14 @@ button.lib-row:hover {
   }
   .lib-steps button {
     font-size: 11px;
-    min-height: 44px;
+    min-height: 36px;
   }
   .lib-calendar {
     padding: 12px;
   }
   .calendar-dates > button {
     font-size: 12px;
-    min-height: 35px;
+    min-height: 30px;
   }
   .calendar-week > span {
     font-size: 9px;
@@ -2593,10 +2593,10 @@ button.lib-row:hover {
     font-size: 13px;
   }
   .lib-calendar > header .icon-btn:not([data-button]) {
-    width: 34px;
-    height: 34px;
-    min-width: 34px;
-    min-height: 34px;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    min-height: 30px;
   }
   .lib-day-timeline > header {
     font-size: 11px;
@@ -2803,8 +2803,8 @@ button.lib-row:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  padding: 24px 30px;
+  gap: 14px;
+  padding: 18px 22px;
   border-bottom: 1px solid var(--line);
 }
 .page-loading > header > span:last-child {
@@ -2824,7 +2824,7 @@ button.lib-row:hover {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 60px 24px;
+  padding: 60px 18px;
 }
 .loading-symbol {
   display: grid;
@@ -2862,7 +2862,7 @@ button.lib-row:hover {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 19px 24px;
+  padding: 19px 18px;
   border-top: 1px solid var(--line);
   font-size: 10px;
   line-height: 1.6;
@@ -2875,7 +2875,7 @@ button.lib-row:hover {
   opacity: 0.6;
 }
 .loading-preview {
-  padding: 28px;
+  padding: 20px;
   background: var(--ground);
 }
 .loading-preview > .page-loading {
@@ -2887,7 +2887,7 @@ button.lib-row:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 14px;
   margin-bottom: 22px;
 }
 .loading-preview-bar > div {
@@ -2909,7 +2909,7 @@ button.lib-row:hover {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 32px;
+  padding: 24px;
   text-align: center;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
@@ -2946,13 +2946,13 @@ button.lib-row:hover {
     gap: 13px;
   }
   .page-loading > header {
-    padding: 20px;
+    padding: 14px;
   }
   .page-loading {
     min-height: 430px;
   }
   .page-loading-center {
-    padding: 45px 20px;
+    padding: 45px 14px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -3247,7 +3247,7 @@ a.lib-link-tile {text-decoration:none;}
 
 /* Shared empty, loading and error states keep the content and next action legible. */
 .ct-state-view {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-4);width:100%;min-width:0;padding:var(--space-8) var(--space-5);text-align:center;font-family:var(--font-sans);}
-.ct-state-glyph {display:grid;place-items:center;flex:none;width:40px;height:40px;border:var(--line-width) solid var(--chrome-divider);border-radius:var(--radius-control);background:var(--chrome-control-surface);background-image:var(--chrome-control-gradient);color:var(--dim);}
+.ct-state-glyph {display:grid;place-items:center;flex:none;width:32px;height:32px;border:var(--line-width) solid var(--chrome-divider);border-radius:var(--radius-control);background:var(--chrome-control-surface);background-image:var(--chrome-control-gradient);color:var(--dim);}
 .ct-state-glyph > svg {stroke-width:var(--icon-stroke);}
 .ct-state-copy {display:flex;flex-direction:column;gap:var(--space-2);max-width:44ch;min-width:0;}
 .ct-state-copy h3 {margin:0;font-family:var(--font-display);font-size:var(--text-base);font-weight:var(--weight-heading);line-height:var(--leading-normal);letter-spacing:0;overflow-wrap:anywhere;}
@@ -3350,7 +3350,7 @@ button.lib-row {border-radius:0;}
 .ct-content-loading[data-layout="viewport"],.page-loading[data-layout="viewport"] {height:100dvh;min-height:100dvh;width:100%;flex:0 0 auto;box-sizing:border-box;}
 .lib-day-timeline .ct-day-strip[data-size="compact"] {padding-block:var(--space-1);}
 .lib-day-timeline .ct-day-strip[data-size="compact"] button {min-height:var(--button-height);padding:var(--space-1) var(--space-2);font-size:var(--text-xs);line-height:var(--leading-normal);}
-@media(max-width:640px),(pointer:coarse){.lib-day-timeline .ct-day-strip[data-size="compact"] button {min-height:var(--control-h-touch);min-width:var(--control-h-touch);}}
+@media (pointer:coarse){.lib-day-timeline .ct-day-strip[data-size="compact"] button {min-height:var(--control-h-touch);min-width:var(--control-h-touch);}}
 
 .lib-day-timeline[data-show-time="false"] .ct-day-timeline-entry {grid-template-columns:minmax(0,1fr);}
 

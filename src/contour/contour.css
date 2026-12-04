@@ -21,7 +21,7 @@
 .radio-options {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 20px;
 }
 .themed-preview .radio-options label {
   display: inline-flex;
@@ -391,7 +391,7 @@
 }
 .dropdown-empty {
   font-size: 12px;
-  padding: 20px 12px;
+  padding: 14px 12px;
   text-align: center;
   color: var(--ink);
 }
@@ -415,7 +415,7 @@
 .custom-dropdown-demos {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 14px;
 }
 .scroll-area {
   overflow: auto;
@@ -435,7 +435,7 @@
 .scroll-demo-wide {
   height: 170px;
   max-width: 100%;
-  padding: 20px;
+  padding: 14px;
 }
 .wide-content {
   width: 850px;
@@ -445,7 +445,7 @@
 .wide-content > div {
   width: 160px;
   flex-shrink: 0;
-  padding: 20px;
+  padding: 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background: var(--ground);
@@ -556,7 +556,7 @@
 .app-sidebar.collapsed .workspace-navigation button {
   justify-content: center;
   padding: 12px 0;
-  min-height: 42px;
+  min-height: 34px;
 }
 .app-sidebar.collapsed .sidebar-rule {
   margin: 20px 5px;
@@ -573,7 +573,7 @@
 }
 .app-sidebar.collapsed .profile {
   justify-content: center;
-  padding: 20px 0;
+  padding: 14px 0;
 }
 .app-sidebar.collapsed .profile > span:nth-child(2),
 .app-sidebar.collapsed .profile > svg {
@@ -670,7 +670,7 @@
 }
 .context-collapsed > .agent-list,
 .context-collapsed > .knowledge-tree {
-  padding: 20px 10px;
+  padding: 14px 10px;
   display: flex;
   flex-direction: column;
 }
@@ -724,8 +724,8 @@
     margin: 0 0 10px;
   }
   .context-nav-head .icon-btn:not([data-button]) {
-    width: 36px;
-    height: 36px;
+    width: 30px;
+    height: 30px;
   }
   .knowledge-tree .context-nav-head {
     margin: 0 0 10px;
@@ -737,19 +737,19 @@
 @media (max-width: 559px) {
   .themed-preview .global-search {
     padding: 8px;
-    width: 35px;
-    height: 35px;
+    width: 30px;
+    height: 30px;
   }
   .themed-preview .text-action {
-    min-height: 36px;
+    min-height: 30px;
     font-size: 10px;
     padding: 6px 8px;
   }
   .themed-preview .app-topbar .icon-btn:not([data-button]) {
-    width: 35px;
-    height: 35px;
-    min-width: 35px;
-    min-height: 35px;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    min-height: 30px;
   }
   .topbar-left {
     gap: 8px;
@@ -758,8 +758,8 @@
     gap: 7px;
   }
   .context-nav-head .icon-btn:not([data-button]) {
-    width: 44px;
-    height: 44px;
+    width: 36px;
+    height: 36px;
   }
 }
 .icon-tools {
@@ -798,7 +798,7 @@
 .icon-library-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 250px;
-  gap: 30px;
+  gap: 22px;
 }
 .icon-result-count {
   font-size: 11px;
@@ -851,7 +851,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   background: var(--ground);
-  padding: 22px;
+  padding: 16px;
 }
 .icon-large-preview {
   height: 120px;
@@ -945,7 +945,7 @@
 @media (max-width: 899px) {
   .icon-library-layout {
     grid-template-columns: minmax(0, 1fr) 210px;
-    gap: 20px;
+    gap: 14px;
   }
   .icon-inspector {
     padding: 17px;
@@ -964,7 +964,7 @@
     margin-left: 0;
   }
   .explorer-nav nav {
-    gap: 20px;
+    gap: 14px;
   }
   .explorer-actions {
     gap: 15px;
@@ -1051,7 +1051,7 @@
   }
   .explorer-nav nav button {
     flex-shrink: 0;
-    min-height: 44px;
+    min-height: 36px;
   }
   .explorer-actions {
     gap: 10px;
@@ -1080,7 +1080,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 19px 20px;
+  padding: 19px 14px;
 }
 .file-card-icon {
   color: var(--dim);
@@ -1107,7 +1107,7 @@
 }
 .file-drop-target {
   margin:0;
-  padding: 24px 17px;
+  padding: 18px 17px;
   background: var(--ground);
   border:0;
   border-radius:0;
@@ -1159,14 +1159,14 @@
   flex-shrink: 0;
 }
 .file-drop-target .btn:not([data-button]) {
-  min-height: 34px;
+  min-height: 30px;
   font-size: 11px;
 }
 .file-card-foot {
   display: flex;
   gap: 7px;
   align-items: center;
-  padding: 13px 20px;
+  padding: 13px 14px;
   border-top: 1px solid var(--line);
   font-size: 10px;
   color: var(--dim);
@@ -1196,7 +1196,7 @@
   display: grid;
   place-items: center;
   width: 36px;
-  height: 42px;
+  height: 34px;
   background: var(--raise);
   border: 1px solid var(--line);
   color: var(--link);
@@ -1257,13 +1257,13 @@
   }
   .file-drop-target {
     margin: 0 12px 12px;
-    padding: 22px 15px;
+    padding: 16px 15px;
   }
   .file-drop-target .btn {
     margin-left: 57px;
   }
   .file-drop-target .btn:not([data-button]) {
-    min-height: 44px;
+    min-height: 36px;
     font-size: 12px;
   }
   .file-drop-target > div:nth-child(2) > span {
@@ -1344,7 +1344,7 @@
   transform: rotate(180deg);
 }
 .disclosure-content {
-  padding: 18px 19px 20px;
+  padding: 18px 19px 14px;
   border-top: 1px solid var(--line);
   background: var(--raise);
 }
@@ -1391,7 +1391,7 @@
 }
 .system-summary {
   display: flex;
-  gap: 26px;
+  gap: 18px;
   align-items: center;
   color: var(--dim);
   font-size: 11px;
@@ -1476,7 +1476,7 @@
 }
 .priority .btn:not([data-button]) {
   font-size: 11px;
-  min-height: 36px;
+  min-height: 30px;
 }
 .priority-art > span {
   font-size: 9px;
@@ -1580,7 +1580,7 @@
   grid-template-columns: minmax(0, 1fr) 260px;
 }
 .dashboard-rail {
-  padding-left: 24px;
+  padding-left: 18px;
 }
 .summary-item > div {
   flex-wrap: wrap;
@@ -1696,7 +1696,7 @@
     grid-template-columns: minmax(0, 1fr) 230px;
   }
   .dashboard-rail {
-    padding-left: 20px;
+    padding-left: 14px;
   }
   .priority-art {
     width: 110px;
@@ -1751,7 +1751,7 @@
     grid-template-columns: 1fr;
   }
   .dashboard-rail {
-    padding: 24px 0 0;
+    padding: 18px 0 0;
     grid-template-columns: 1fr 1fr;
   }
   .priority-art {
@@ -1791,7 +1791,7 @@
 }
 @media (max-width: 559px) {
   .dropdown-trigger {
-    min-height: var(--control-h-touch);
+    min-height: var(--control-h);
     font-size: var(--text-field, 12px);
     border-color: var(--chrome-line);
     background: var(--chrome-control-surface);
@@ -1800,7 +1800,7 @@
     transition: border-color var(--hover-duration) ease, box-shadow var(--hover-duration) ease, background-color var(--hover-duration) ease;
   }
   .dropdown-option {
-    min-height: var(--control-h-touch);
+    min-height: var(--control-h);
     font-size: var(--text-field, 12px);
   }
   .dropdown-panel {
@@ -1907,18 +1907,18 @@
     font-size: 10px;
   }
   .icon-btn:not([data-button]) {
-    width: 44px;
-    height: 44px;
+    width: 36px;
+    height: 36px;
   }
   .task-row {
     min-height: 56px;
   }
   .switch-row {
-    min-height: 44px;
+    min-height: 36px;
   }
   .choice-row label,
   .radio-group label {
-    min-height: 44px;
+    min-height: 36px;
   }
 }
 
@@ -2122,7 +2122,7 @@
   overflow: hidden;
 }
 .dashboard-metric {
-  padding: 21px 22px 20px;
+  padding: 16px 16px 14px;
   min-width: 0;
   border-left: 1px solid var(--line);
 }
@@ -2161,7 +2161,7 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .dashboard-metric {
-    padding: 18px 20px;
+    padding: 18px 14px;
   }
   .dashboard-metric:nth-child(3) {
     border-left: 0;
@@ -2178,7 +2178,7 @@
     font-size: 10px;
   }
   .dashboard-metric dd > span {
-    min-height: 34px;
+    min-height: 30px;
   }
 }
 .explorer-nav nav {
@@ -2232,10 +2232,10 @@
 }
 
 .app-sidebar .sidebar-help.icon-btn:not([data-button]) {
-  width: 34px;
-  height: 34px;
-  min-width: 34px;
-  min-height: 34px;
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  min-height: 30px;
   padding: 0;
   font-size: 14px;
 }
@@ -2247,8 +2247,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  padding: 18px 24px;
+  gap: 14px;
+  padding: 18px 18px;
   background: var(--raise);
   border-bottom: 1px solid var(--line);
 }
@@ -2277,7 +2277,7 @@
   justify-content: center;
   gap: 8px;
   padding: 9px 11px;
-  min-height: 36px;
+  min-height: 30px;
   border: 1px solid var(--line);
   background: var(--ground);
   border-radius: var(--radius-control);
@@ -2325,7 +2325,7 @@
     flex-direction: column;
     gap: 3px;
     padding: 8px;
-    min-height: 44px;
+    min-height: 36px;
   }
   .layout-example-options button > span {
     padding: 0;
@@ -2359,7 +2359,7 @@
 .app-sidebar { padding-top: 0; }
 .app-sidebar .sidebar-fixed-header {
   flex: 0 0 auto;
-  padding: 22px var(--sidebar-inset) 18px;
+  padding: 16px var(--sidebar-inset) 18px;
   border-bottom: 1px solid var(--line);
   background: var(--nav);
 }

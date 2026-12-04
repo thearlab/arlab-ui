@@ -8,8 +8,11 @@
 .lib-breadcrumbs[data-truncate] > span[aria-current] {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 @media(max-width:640px) {
   .ct-app-header {gap:var(--space-2);}
-  .ct-app-header-search {min-width:var(--control-h-touch);min-height:var(--control-h-touch);width:var(--control-h-touch);padding:0;justify-content:center;}
+  .ct-app-header-search {min-width:var(--control-h);min-height:var(--control-h);width:var(--control-h);padding:0;justify-content:center;}
   .ct-app-header-search-label,.ct-app-header-shortcut {display:none;}
+  /* One row on a phone: the shell's space button already names where you are. */
+  .ct-app-header:not(:has(.ct-app-header-search-content)) .ct-app-header-context {display:none;}
+  .ct-app-header-actions {flex-wrap:nowrap;margin-inline-start:auto;}
 }
 
 .ct-app-header-search-content {width:clamp(160px,24vw,360px);min-width:0;}
