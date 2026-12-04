@@ -95,7 +95,7 @@ select {
   left: 20px;
   background: var(--raise);
   color: var(--ink);
-  padding: 14px;
+  padding: 10px;
   z-index: 500;
 }
 .skip-link:focus {
@@ -116,7 +116,7 @@ select {
 .studio-brand {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   color: var(--dim);
   font-size: 12px;
 }
@@ -177,7 +177,7 @@ select {
   justify-content: space-between;
   align-items: center;
   margin: 30px 0 24px;
-  gap: 18px;
+  gap: 12px;
 }
 .studio-intro h1 {
   font-size: 30px;
@@ -199,7 +199,7 @@ select {
 .direction-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  gap: 10px;
 }
 .direction-card {
   position: relative;
@@ -211,7 +211,7 @@ select {
   border-radius: var(--radius-panel);
   background: var(--raise);
   min-height: 126px;
-  padding: 18px 14px;
+  padding: 12px 10px;
   overflow: hidden;
 }
 .direction-card:hover {
@@ -318,8 +318,8 @@ select {
   justify-content: space-between;
   align-items: center;
   border-bottom: 1px solid var(--line);
-  gap: 14px;
-  height: 40px;
+  gap: 10px;
+  height: 34px;
 }
 .explorer-nav nav {
   display: flex;
@@ -349,7 +349,7 @@ select {
 .explorer-actions {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
 }
 .explorer-actions button {
   display: flex;
@@ -374,7 +374,7 @@ select {
   height: 62px;
   font-size: 11px;
   color: var(--dim);
-  gap: 14px;
+  gap: 10px;
 }
 .preview-caption > div:first-child {
   display: flex;
@@ -434,12 +434,12 @@ select {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   color: var(--dim);
   font-size: 10px;
 }
 .preview-footer {
-  padding: 14px 1px;
+  padding: 10px 1px;
 }
 .preview-footer > span:first-child {
   display: flex;
@@ -455,19 +455,19 @@ select {
   color: var(--dim);
 }
 .studio-footer {
-  padding: 27px 0 22px;
+  padding: 27px 0 16px;
   border-top: 1px solid var(--line);
   margin-top: 20px;
 }
 .focus-mode {
-  padding: 0 14px;
+  padding: 0 10px;
   max-width: none;
 }
 .focus-mode .explorer {
   margin-top: 0;
 }
 .focus-mode .preview-caption {
-  height: 52px;
+  height: 36px;
 }
 .focus-mode .themed-preview {
   min-height: calc(100vh - 150px);
@@ -520,8 +520,8 @@ select {
   white-space: nowrap;
 }
 .btn:not([data-button]) {
-  min-height: var(--control-h, 32px);
-  padding: 8px 13px;
+  min-height: var(--control-h, 28px);
+  padding: 8px 10px;
   font-size: 12px;
   font-weight: 500;
   line-height: 1.3;
@@ -574,8 +574,8 @@ select {
   box-shadow: var(--icon-rest-shadow);
 }
 .icon-btn:not([data-button]) {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
 }
 .icon-btn:hover {
   background: var(--icon-hover-surface);
@@ -664,7 +664,7 @@ select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   margin-bottom: 18px;
 }
 .section-head h3 {
@@ -726,7 +726,7 @@ select {
   background: var(--chrome-control-surface);
   border-radius: var(--radius-sm);
   color: var(--dim);
-  padding: 0 11px;
+  padding: 0 8px;
   border-color: var(--chrome-line);
   background-image: var(--chrome-control-gradient);
   box-shadow: var(--chrome-control-shadow);
@@ -775,7 +775,7 @@ select {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  padding: 14px 16px;
+  padding: 10px 12px;
   border-radius: var(--radius-panel);
   font-size: 12px;
   line-height: 1.7;
@@ -787,7 +787,7 @@ select {
   font-weight:var(--weight-semibold);
 }
 .empty-state {
-  padding: 36px 14px;
+  padding: 36px 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -798,8 +798,8 @@ select {
   display: grid;
   place-items: center;
   background: var(--sunken);
-  width: 36px;
-  height: 36px;
+  width: 30px;
+  height: 30px;
   border-radius: var(--radius-sm);
   color: var(--dim);
   margin-bottom: 4px;
@@ -818,7 +818,7 @@ select {
 .facts > div {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
   font-size: 12px;
@@ -870,8 +870,8 @@ select {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 14px;
-  padding: 19px 18px;
+  gap: 10px;
+  padding: 12px 12px;
   border-bottom: 1px solid var(--line);
   background: var(--raise);
   position: sticky;
@@ -888,7 +888,7 @@ select {
   font-weight: var(--weight-heading);
 }
 .modal-body {
-  padding: 18px;
+  padding: 12px;
 }
 .modal-actions {
   display: flex;
@@ -938,7 +938,7 @@ select {
   align-items: center;
   width: 100%;
   gap: 12px;
-  padding: 17px 0;
+  padding: 12px 0;
   border: 0;
   border-bottom: 1px solid var(--line);
   font-size: 13px;
@@ -949,12 +949,12 @@ select {
 }
 .account-heading {
   display: flex;
-  gap: 14px;
+  gap: 10px;
   align-items: center;
 }
 .account-heading .avatar {
-  width: 40px;
-  height: 40px;
+  width: 34px;
+  height: 34px;
   font-size: 14px;
 }
 .account-heading p {
@@ -1002,7 +1002,7 @@ select {
   color: var(--ink);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-pop);
-  padding: 13px 16px;
+  padding: 10px 12px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1032,7 +1032,7 @@ select {
   flex-shrink: 0;
   background: var(--nav);
   border-right: 1px solid var(--line);
-  padding: 27px 17px 0;
+  padding: 27px 12px 0;
   display: flex;
   flex-direction: column;
   color: var(--navInk);
@@ -1173,7 +1173,7 @@ select {
   display: flex;
   gap: 9px;
   align-items: center;
-  padding: 18px 12px;
+  padding: 12px 12px;
   border: 0;
   color: var(--navInk);
   font-size: 11px;
@@ -1182,7 +1182,7 @@ select {
   display: flex;
   align-items: center;
   gap: 9px;
-  padding: 19px 6px;
+  padding: 12px 6px;
   border: 0;
   border-top: 1px solid var(--line);
   width: 100%;
@@ -1218,7 +1218,7 @@ select {
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
   padding: 0 var(--page-pad);
-  gap: 14px;
+  gap: 10px;
   background: var(--raise);
 }
 .topbar-left {
@@ -1271,7 +1271,7 @@ select {
 }
 .workspace-page,
 .studio-page {
-  padding: 24px var(--page-pad) 36px;
+  padding: 16px var(--page-pad) 36px;
   flex: 1;
   min-width: 0;
 }
@@ -1279,7 +1279,7 @@ select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 12px;
   margin-bottom: 30px;
 }
 .page-context {
@@ -1305,11 +1305,11 @@ select {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  padding: 16px 0;
+  padding: 12px 0;
   margin-bottom: 28px;
 }
 .summary-item {
-  padding: 0 16px;
+  padding: 0 12px;
   border-left: 1px solid var(--line);
 }
 .summary-item:first-child {
@@ -1346,7 +1346,7 @@ select {
 .dashboard-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 242px;
-  gap: 20px;
+  gap: 14px;
 }
 .dashboard-primary,
 .dashboard-rail {
@@ -1363,7 +1363,7 @@ select {
   color:var(--link,var(--accent));
 }
 .priority-copy {
-  padding: 16px 18px;
+  padding: 12px 12px;
   flex: 1;
   min-width: 0;
 }
@@ -1407,7 +1407,7 @@ select {
   flex-direction: column;
   position: relative;
   color:var(--link,var(--accent));
-  padding: 12px 16px 16px 0;
+  padding: 12px 12px 12px 0;
   opacity: 0.65;
   overflow: hidden;
 }
@@ -1448,7 +1448,7 @@ select {
   padding-right: 0;
 }
 .project-table td {
-  padding: 14px 10px;
+  padding: 10px 10px;
   border-bottom: 1px solid var(--line);
   font-size: 11px;
 }
@@ -1464,7 +1464,7 @@ select {
 .project-name {
   display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 8px;
   border: 0;
   padding: 0;
   text-align: left;
@@ -1497,15 +1497,15 @@ select {
 }
 .project-mark svg {
   width: 31px;
-  height: 30px;
+  height: 26px;
 }
 .project-mark.large {
   width: 50px;
-  height: 56px;
+  height: 40px;
 }
 .project-mark.large svg {
-  width: 36px;
-  height: 36px;
+  width: 30px;
+  height: 30px;
 }
 .date-cell {
   color: var(--dim);
@@ -1529,8 +1529,8 @@ select {
 .activity-row {
   display: flex;
   align-items: center;
-  gap: 11px;
-  padding: 13px 0;
+  gap: 8px;
+  padding: 10px 0;
   border-bottom: 1px solid var(--line);
   font-size: 11px;
 }
@@ -1568,7 +1568,7 @@ select {
 }
 .dashboard-rail {
   border-left: 1px solid var(--line);
-  padding-left: 18px;
+  padding-left: 12px;
 }
 .schedule .section-head {
   margin-bottom: 20px;
@@ -1626,7 +1626,7 @@ select {
   display: flex;
   align-items: flex-start;
   gap: 9px;
-  padding: 4px 0 16px;
+  padding: 4px 0 12px;
   border: 0;
   position: relative;
   width: 100%;
@@ -1688,7 +1688,7 @@ select {
 }
 .agents-glance {
   margin-top: 27px;
-  padding-top: 16px;
+  padding-top: 12px;
   border-top: 1px solid var(--line);
 }
 .agents-glance .section-head {
@@ -1749,7 +1749,7 @@ select {
 }
 .knowledge-glance {
   margin-top: 25px;
-  padding: 18px 12px;
+  padding: 12px 12px;
   background: var(--ground);
   border: 1px solid var(--line);
   width: 100%;
@@ -1788,10 +1788,10 @@ select {
 .app-bottom {
   margin-top: auto;
   border-top: 1px solid var(--line);
-  padding: 13px var(--page-pad);
+  padding: 10px var(--page-pad);
   display: flex;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
   font-size: 8px;
   color: var(--dim);
 }
@@ -1842,8 +1842,8 @@ select {
   margin: 18px 0 25px;
 }
 .project-list .project-table td {
-  padding-top: 14px;
-  padding-bottom: 14px;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 .project-list .project-type {
   display: inline;
@@ -1851,13 +1851,13 @@ select {
 .project-cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: 12px;
 }
 .project-card {
   border: 1px solid var(--line);
   background: var(--raise);
   border-radius: var(--radius-panel);
-  padding: 14px;
+  padding: 10px;
   text-align: left;
   min-width: 0;
   background-color: var(--raise);
@@ -1897,7 +1897,7 @@ select {
   justify-content: space-between;
   align-items: center;
   margin-top: 22px;
-  padding-top: 14px;
+  padding-top: 10px;
   font-size: 10px;
   color: var(--dim);
 }
@@ -1908,8 +1908,8 @@ select {
 .task-row {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 14px 0;
+  gap: 10px;
+  padding: 10px 0;
   border-bottom: 1px solid var(--line);
   font-size: 13px;
   cursor: pointer;
@@ -1934,7 +1934,7 @@ select {
 }
 .system-health {
   margin-top: 26px;
-  padding-top: 18px;
+  padding-top: 12px;
   border-top: 1px solid var(--line);
 }
 .system-health .section-head h3 {
@@ -1984,7 +1984,7 @@ select {
   box-shadow: var(--shadow-surface);
 }
 .agent-list {
-  padding: 14px 12px;
+  padding: 10px 12px;
   background: var(--ground);
   border-right: 1px solid var(--line);
   display: flex;
@@ -2009,7 +2009,7 @@ select {
   gap: 10px;
   text-align: left;
   border: 1px solid transparent;
-  padding: 13px 8px;
+  padding: 10px 8px;
   border-radius: var(--radius-sm);
   margin-bottom: 5px;
 }
@@ -2044,7 +2044,7 @@ select {
 .agent-list-foot {
   margin-top: auto;
   border-top: 1px solid var(--line);
-  padding: 14px 8px 0;
+  padding: 10px 8px 0;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -2056,15 +2056,15 @@ select {
   background: var(--raise);
 }
 .agent-detail-head {
-  padding: 20px;
+  padding: 14px;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
 }
 .agent-identity {
   display: flex;
-  gap: 15px;
+  gap: 10px;
   align-items: flex-start;
 }
 .agent-glyph.large {
@@ -2101,8 +2101,8 @@ select {
 .agent-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-  padding: 0 20px 18px;
+  gap: 10px;
+  padding: 0 14px 12px;
 }
 .agent-stats > div {
   border-right: 1px solid var(--line);
@@ -2128,11 +2128,11 @@ select {
   background: transparent;
   box-shadow: none;
   border-radius: 0;
-  gap: 18px;
-  padding: 0 20px;
+  gap: 12px;
+  padding: 0 14px;
 }
 .detail-tabs button {
-  padding: 14px 0;
+  padding: 10px 0;
   border: 0;
   position: relative;
   font-size: 11px;
@@ -2152,7 +2152,7 @@ select {
   background: var(--accent);
 }
 .agent-detail-body {
-  padding: 20px;
+  padding: 14px;
 }
 .agent-detail-body > p {
   font-size: 12px;
@@ -2166,7 +2166,7 @@ select {
   margin: 26px 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 .agent-steps > div {
   display: flex;
@@ -2201,7 +2201,7 @@ select {
   gap: 12px;
   margin-top: 25px;
   border-top: 1px solid var(--line);
-  padding-top: 14px;
+  padding-top: 10px;
 }
 .agent-knowledge > div {
   flex: 1;
@@ -2226,8 +2226,8 @@ select {
 .run-history-row {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 17px 0;
+  gap: 12px;
+  padding: 12px 0;
   border-bottom: 1px solid var(--line);
   font-size: 11px;
 }
@@ -2241,7 +2241,7 @@ select {
 .instruction-list {
   font-size: 12px;
   color: var(--dim);
-  padding-left: 19px;
+  padding-left: 12px;
   line-height: 2;
   margin: 20px 0;
 }
@@ -2265,7 +2265,7 @@ select {
   flex: 1;
 }
 .knowledge-tree {
-  padding: 20px 16px;
+  padding: 14px 12px;
   background: var(--ground);
   border-right: 1px solid var(--line);
   display: flex;
@@ -2291,7 +2291,7 @@ select {
   align-items: center;
   gap: 9px;
   border: 0;
-  padding: 11px 8px;
+  padding: 8px 8px;
   border-radius: var(--radius-sm);
   font-size: 10px;
   color: var(--dim);
@@ -2306,7 +2306,7 @@ select {
   background: var(--sunken);
 }
 .library-note {
-  padding: 18px 7px;
+  padding: 12px 7px;
   margin-top: auto;
   color: var(--dim);
 }
@@ -2322,7 +2322,7 @@ select {
   font-size: 9px;
 }
 .reading-page {
-  padding: 20px 36px 40px;
+  padding: 14px 36px 40px;
   min-width: 0;
 }
 .doc-breadcrumb {
@@ -2350,10 +2350,10 @@ select {
 .doc-meta {
   display: flex;
   align-items: center;
-  gap: 17px;
+  gap: 12px;
   color: var(--dim);
   font-size: 9px;
-  padding: 14px 0;
+  padding: 10px 0;
   border-bottom: 1px solid var(--line);
   margin-bottom: 25px;
   flex-wrap: wrap;
@@ -2380,7 +2380,7 @@ select {
 .reading-columns {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 140px;
-  gap: 22px;
+  gap: 16px;
 }
 .doc-prose {
   max-width: 70ch;
@@ -2404,7 +2404,7 @@ select {
   letter-spacing: 0;
 }
 .doc-prose ul {
-  padding-left: 18px;
+  padding-left: 12px;
   color: var(--dim);
   font-size: 12px;
   line-height: 1.9;
@@ -2412,7 +2412,7 @@ select {
 .doc-prose blockquote {
   margin: 26px 0;
   border-left: 2px solid var(--accent);
-  padding: 10px 14px;
+  padding: 10px 10px;
   font-size: 17px;
   line-height: 1.6;
   font-family: var(--font-display);
@@ -2426,12 +2426,12 @@ select {
   display: flex;
   flex-direction: column;
   margin: 20px 0;
-  gap: 16px;
+  gap: 12px;
 }
 .doc-process > div {
   display: flex;
   align-items: flex-start;
-  gap: 13px;
+  gap: 10px;
 }
 .doc-process > div > span {
   font-size: 10px;
@@ -2456,13 +2456,13 @@ select {
 }
 .doc-toc {
   border-left: 1px solid var(--line);
-  padding-left: 14px;
+  padding-left: 10px;
   align-self: start;
   position: sticky;
   top: 30px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 .doc-toc > span:first-child {
   font-size: 10px;
@@ -2496,7 +2496,7 @@ select {
 .doc-feedback {
   border-top: 1px solid var(--line);
   margin-top: 28px;
-  padding-top: 14px;
+  padding-top: 10px;
   display: flex;
   gap: 8px;
   align-items: center;
@@ -2505,7 +2505,7 @@ select {
 }
 .doc-feedback .btn:not([data-button]) {
   font-size: 9px;
-  min-height: 30px;
+  min-height: 26px;
   padding: 6px 8px;
 }
 /* Edition: horizontal navigation, editorial hierarchy, asymmetric lead */
@@ -2566,7 +2566,7 @@ select {
   gap: 27px;
 }
 .edition-subnav .workspace-navigation button {
-  padding: 13px 0;
+  padding: 10px 0;
   font-size: 11px;
   border-radius: 0;
 }
@@ -2615,10 +2615,10 @@ select {
 .edition-lead {
   display: grid;
   grid-template-columns: 1.8fr 1fr;
-  gap: 22px;
+  gap: 16px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  padding: 18px 0;
+  padding: 12px 0;
   margin-bottom: 32px;
 }
 .edition-lead .priority {
@@ -2630,7 +2630,7 @@ select {
   border-radius: 0;
 }
 .edition-lead .priority-copy {
-  padding: 18px 18px;
+  padding: 12px 12px;
 }
 .edition-lead .priority h3 {
   font-size: 29px;
@@ -2650,10 +2650,10 @@ select {
   border: 0;
   padding: 8px 0;
   margin: 0;
-  gap: 14px;
+  gap: 10px;
 }
 .edition-lead .summary-item {
-  padding: 0 17px;
+  padding: 0 12px;
   border-left: 1px solid var(--line);
 }
 .edition-lead .summary-item > div {
@@ -2691,8 +2691,8 @@ select {
   font-size: 21px;
 }
 [data-direction="edition"] .project-table td {
-  padding-top: 19px;
-  padding-bottom: 19px;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 [data-direction="edition"] .project-name strong {
   font-size: 13px;
@@ -2730,7 +2730,7 @@ select {
 }
 [data-direction="edition"] .knowledge-tree {
   background: var(--raise);
-  padding: 35px 18px;
+  padding: 35px 12px;
 }
 [data-direction="edition"] .reading-page {
   padding: 35px 55px;
@@ -2766,7 +2766,7 @@ select {
 }
 [data-direction="instrument"] .app-sidebar {
   border-color: var(--nav);
-  padding-top: 18px;
+  padding-top: 12px;
 }
 [data-direction="instrument"] .sidebar-brand,
 [data-direction="instrument"] .profile strong {
@@ -2799,7 +2799,7 @@ select {
 }
 [data-direction="instrument"] .summary-strip {
   background: var(--raise);
-  padding: 14px;
+  padding: 10px;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   margin-bottom: 22px;
@@ -2812,7 +2812,7 @@ select {
 }
 [data-direction="instrument"] .dashboard-grid {
   grid-template-columns: minmax(0, 1fr) 240px;
-  gap: 16px;
+  gap: 12px;
 }
 [data-direction="instrument"] .dashboard-rail {
   border: 0;
@@ -2829,11 +2829,11 @@ select {
   font-size: 22px;
 }
 [data-direction="instrument"] .priority-copy {
-  padding: 19px 16px;
+  padding: 12px 12px;
 }
 [data-direction="instrument"] .priority-art {
   width: 140px;
-  padding: 10px 15px 10px 0;
+  padding: 10px 10px 10px 0;
 }
 [data-direction="instrument"] .priority-art svg {
   width: 145px;
@@ -2848,7 +2848,7 @@ select {
 [data-direction="instrument"] .schedule,
 [data-direction="instrument"] .agents-glance,
 [data-direction="instrument"] .system-health {
-  padding: 18px;
+  padding: 12px;
   background: var(--raise);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
@@ -2866,8 +2866,8 @@ select {
   padding-right: 0;
 }
 [data-direction="instrument"] .project-mark {
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
 }
 [data-direction="instrument"] .project-name {
   gap: 8px;
@@ -2899,7 +2899,7 @@ select {
 [data-direction="instrument"] .project-list,
 [data-direction="instrument"] .task-page,
 [data-direction="instrument"] .activity-page {
-  padding: 18px;
+  padding: 12px;
   background: var(--raise);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
@@ -2947,7 +2947,7 @@ select {
 .system-intent {
   max-width: 225px;
   border-left: 1px solid var(--line);
-  padding-left: 18px;
+  padding-left: 12px;
 }
 .system-intent span {
   font-size: 10px;
@@ -2981,7 +2981,7 @@ select {
 .color-grid {
   display: grid;
   grid-template-columns: repeat(8, minmax(0, 1fr));
-  gap: 14px;
+  gap: 10px;
 }
 .color-token {
   border: 0;
@@ -2993,7 +2993,7 @@ select {
   display: flex;
   justify-content: flex-end;
   align-items: flex-end;
-  padding: 11px;
+  padding: 8px;
   height: 100px;
   border: 1px solid color-mix(in srgb, var(--line) 35%, transparent);
   border-radius: var(--radius-sm);
@@ -3027,10 +3027,10 @@ select {
 .semantic-row {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
+  gap: 10px;
   margin-top: 25px;
   border-top: 1px solid var(--line);
-  padding-top: 16px;
+  padding-top: 12px;
 }
 .semantic-row > div {
   display: flex;
@@ -3039,7 +3039,7 @@ select {
 }
 .semantic-swatch {
   width: 8px;
-  height: 32px;
+  height: 28px;
   border-radius: 1px;
 }
 .semantic-swatch.ok {
@@ -3075,8 +3075,8 @@ select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding: 14px 16px;
+  gap: 10px;
+  padding: 10px 12px;
   font-size: 10px;
   color: var(--dim);
   flex-wrap: wrap;
@@ -3098,7 +3098,7 @@ select {
   gap: 44px;
 }
 .type-hero {
-  padding: 18px 22px;
+  padding: 12px 16px;
   background: var(--ground);
   border-radius: var(--radius-panel);
 }
@@ -3130,7 +3130,7 @@ select {
   overflow-wrap: anywhere;
 }
 .type-scale-row {
-  padding: 14px 0;
+  padding: 10px 0;
   border-bottom: 1px solid var(--line);
 }
 .type-scale-row:first-child {
@@ -3173,7 +3173,7 @@ select {
 .spacing-scale {
   height: 92px;
   display: flex;
-  gap: 13px;
+  gap: 10px;
   align-items: flex-start;
   margin-bottom: 20px;
 }
@@ -3181,10 +3181,10 @@ select {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 13px;
+  gap: 10px;
 }
 .spacing-scale > div > span {
-  height: 32px;
+  height: 28px;
   background: var(--tint);
   border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
   border-radius: var(--radius-control);
@@ -3203,7 +3203,7 @@ select {
   border-top: 1px solid var(--line);
   padding: 12px 0;
   font-size: 11px;
-  gap: 16px;
+  gap: 12px;
   line-height: 1.8;
 }
 .system-facts dt {
@@ -3215,7 +3215,7 @@ select {
 .radius-samples {
   display: flex;
   justify-content: space-between;
-  gap: 18px;
+  gap: 12px;
   height: 112px;
   margin-bottom: 1px;
 }
@@ -3227,7 +3227,7 @@ select {
   flex: 1;
 }
 .radius-samples > div > span {
-  height: 40px;
+  height: 34px;
   width: 70px;
   display: block;
   background: var(--tint);
@@ -3243,17 +3243,17 @@ select {
   font-size: 9px;
 }
 .motion-demo {
-  padding: 10px 0 18px;
+  padding: 10px 0 12px;
 }
 .motion-demo > button {
   border: 1px solid var(--line);
   background: var(--ground);
   border-radius: var(--radius-sm);
-  padding: 16px;
+  padding: 12px;
   width: 100%;
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   font-size: 12px;
 }
 .motion-demo > button > span:first-child {
@@ -3276,8 +3276,8 @@ select {
 .department-tokens {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px 16px;
-  padding: 8px 0 18px;
+  gap: 10px 12px;
+  padding: 8px 0 12px;
 }
 .department-tokens > span {
   font-size: 11px;
@@ -3297,7 +3297,7 @@ select {
 }
 .chart-token-strip > div {
   flex: 1;
-  height: 50px;
+  height: 36px;
   border-radius: 2px;
   display: grid;
   place-items: center;
@@ -3310,14 +3310,14 @@ select {
   margin-top: 20px !important;
 }
 .system-download {
-  padding: 18px;
+  padding: 12px;
   background: var(--tint);
   border: 1px solid color-mix(in srgb, var(--accent) 15%, transparent);
   border-radius: var(--radius-panel);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
 }
 .system-download h3 {
   font-size: 18px;
@@ -3329,12 +3329,12 @@ select {
 .component-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 18px;
+  gap: 12px;
   margin-bottom: 38px;
 }
 .component-section {
   border: 1px solid var(--line);
-  padding: 18px;
+  padding: 12px;
   border-radius: var(--radius-panel);
   min-width: 0;
   background: var(--raise);
@@ -3364,7 +3364,7 @@ select {
 .component-note {
   border-top: 1px solid var(--line);
   margin-top: 25px;
-  padding-top: 16px;
+  padding-top: 12px;
   font-size: 11px;
   line-height: 1.7;
   color: var(--dim);
@@ -3380,7 +3380,7 @@ select {
 .switch-row {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   margin-bottom: 25px;
   position: relative;
   cursor: pointer;
@@ -3446,7 +3446,7 @@ select {
 }
 .choice-row {
   display: flex;
-  gap: 18px;
+  gap: 12px;
   align-items: center;
   flex-wrap: wrap;
   font-size: 11px;
@@ -3461,10 +3461,10 @@ select {
 .radio-group {
   border: 0;
   border-top: 1px solid var(--line);
-  padding: 14px 0 0;
+  padding: 10px 0 0;
   margin: 20px 0 0;
   display: flex;
-  gap: 14px;
+  gap: 10px;
   font-size: 11px;
 }
 .radio-group legend {
@@ -3533,7 +3533,7 @@ select {
 .notice-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  gap: 10px;
 }
 .notice-grid .notice {
   font-size: 11px;
@@ -3544,13 +3544,13 @@ select {
 }
 .skeleton-demo > div {
   display: flex;
-  gap: 14px;
+  gap: 10px;
   margin-bottom: 19px;
   align-items: center;
 }
 .skeleton-demo > div > span:first-child {
   width: 32px;
-  height: 30px;
+  height: 26px;
   background: var(--sunken);
   flex-shrink: 0;
 }
@@ -3561,10 +3561,10 @@ select {
 .skeleton-demo > p {
   font-size: 11px;
   text-align: center;
-  padding-top: 15px;
+  padding-top: 10px;
 }
 .overlay-specimen {
-  padding: 18px;
+  padding: 12px;
   background: var(--ground);
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
@@ -3584,7 +3584,7 @@ select {
   background: var(--raise);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
-  padding: 14px;
+  padding: 10px;
   box-shadow: var(--shadow-pop);
 }
 .mini-modal > span:first-child {
@@ -3624,7 +3624,7 @@ select {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  padding: 20px;
+  padding: 14px;
   border: 1px dashed var(--strong);
   border-radius: var(--radius-panel);
   cursor: pointer;
@@ -3665,7 +3665,7 @@ select {
 }
 .disclosure {
   border-bottom: 1px solid var(--line);
-  padding: 15px 0;
+  padding: 10px 0;
   font-size: 11px;
   margin-top: 10px;
 }
@@ -3705,10 +3705,10 @@ select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
   margin-top: 16px;
   border-top: 1px solid var(--line);
-  padding-top: 16px;
+  padding-top: 12px;
 }
 .save-bar > span {
   display: flex;
@@ -3729,8 +3729,8 @@ select {
 .component-catalogue summary {
   display: flex;
   align-items: center;
-  gap: 18px;
-  padding: 18px 0;
+  gap: 12px;
+  padding: 12px 0;
   cursor: pointer;
   font-size: 12px;
   list-style: none;
@@ -3754,12 +3754,12 @@ select {
   font-size: 12px;
   line-height: 1.8;
   max-width: 80ch;
-  padding: 0 0 14px 124px;
+  padding: 0 0 10px 124px;
 }
 .principles-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
+  gap: 14px;
   margin-bottom: 38px;
   padding-bottom: 35px;
   border-bottom: 1px solid var(--line);
@@ -3781,9 +3781,9 @@ select {
 .pattern-table > div {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   border-top: 1px solid var(--line);
-  padding: 14px 0;
+  padding: 10px 0;
 }
 .pattern-table h3 {
   font-size: 14px;
@@ -3851,13 +3851,13 @@ select {
   display: none;
 }
 .wireframe-6 > div {
-  padding: 8px 15px;
+  padding: 8px 10px;
 }
 .wireframe-6 span {
   height: 8px;
 }
 .guide-list {
-  padding-left: 18px;
+  padding-left: 12px;
   margin: 0;
   color: var(--dim);
   font-size: 12px;
@@ -3869,11 +3869,11 @@ select {
 .migration-steps {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 18px 40px;
+  gap: 12px 40px;
 }
 .migration-steps > div {
   display: flex;
-  gap: 14px;
+  gap: 10px;
 }
 .migration-steps > div > span {
   width: 27px;
@@ -3931,7 +3931,7 @@ select {
     width: 190px;
   }
   .dashboard-rail {
-    padding-left: 22px;
+    padding-left: 16px;
   }
   .agenda-item strong {
     font-size: 11px;
@@ -3957,10 +3957,10 @@ select {
 }
 @media (max-width: 1250px) {
   .design-studio {
-    padding: 0 20px;
+    padding: 0 14px;
   }
   .direction-card {
-    padding: 16px;
+    padding: 12px;
     border-radius: var(--radius-panel);
   }
   .type-preview {
@@ -3974,7 +3974,7 @@ select {
     font-size: 16px;
   }
   .summary-item {
-    padding: 0 15px;
+    padding: 0 10px;
   }
   .summary-item > div {
     gap: 8px;
@@ -3983,11 +3983,11 @@ select {
     font-size: 8px;
   }
   .dashboard-grid {
-    gap: 16px;
+    gap: 12px;
     grid-template-columns: minmax(0, 1fr) 210px;
   }
   .dashboard-rail {
-    padding-left: 14px;
+    padding-left: 10px;
   }
   .priority-art {
     width: 125px;
@@ -3997,13 +3997,13 @@ select {
     height: 155px;
   }
   .priority-copy {
-    padding: 14px;
+    padding: 10px;
   }
   .priority h3 {
     font-size: 20px;
   }
   .project-table td {
-    padding: 14px 7px;
+    padding: 10px 7px;
   }
   .project-name {
     gap: 8px;
@@ -4022,7 +4022,7 @@ select {
     grid-template-columns: 190px minmax(0, 1fr);
   }
   .reading-page {
-    padding: 20px;
+    padding: 14px;
   }
   .reading-columns {
     grid-template-columns: minmax(0, 1fr);
@@ -4041,12 +4041,12 @@ select {
     box-shadow: var(--shadow-surface);
   }
   .agent-detail-head {
-    padding: 16px;
+    padding: 12px;
     flex-wrap: wrap;
   }
   .agent-stats,
   .agent-detail-body {
-    padding: 16px;
+    padding: 12px;
   }
   .agent-detail-head > .btn {
     margin-left: 64px;
@@ -4055,7 +4055,7 @@ select {
   .agent-stats {
     grid-template-columns: 1fr 1fr;
     padding-top: 0;
-    gap: 18px;
+    gap: 12px;
   }
   .agent-stats > div:nth-child(2) {
     border: 0;
@@ -4080,27 +4080,27 @@ select {
   }
   [data-direction="edition"] .dashboard-grid {
     grid-template-columns: minmax(0, 1fr) 250px;
-    gap: 18px;
+    gap: 12px;
   }
   [data-direction="edition"] .dashboard-rail {
-    padding-left: 18px;
+    padding-left: 12px;
   }
   [data-direction="edition"] .topbar-left {
     gap: 40px;
   }
   [data-direction="edition"] .reading-columns {
     grid-template-columns: minmax(0, 1fr) 145px;
-    gap: 22px;
+    gap: 16px;
   }
   [data-direction="edition"] .doc-toc {
     display: flex;
   }
   [data-direction="edition"] .reading-page {
-    padding: 22px;
+    padding: 16px;
   }
   [data-direction="instrument"] .dashboard-grid {
     grid-template-columns: minmax(0, 1fr) 210px;
-    gap: 18px;
+    gap: 12px;
   }
   [data-direction="instrument"] .priority-art {
     width: 100px;
@@ -4110,10 +4110,10 @@ select {
     height: 130px;
   }
   [data-direction="instrument"] .projects-section {
-    padding: 16px;
+    padding: 12px;
   }
   [data-direction="instrument"] .project-table td {
-    padding: 14px 5px;
+    padding: 10px 5px;
   }
   [data-direction="instrument"] .project-name strong {
     font-size: 10px;
@@ -4144,11 +4144,11 @@ select {
     min-height: 850px;
   }
   .app-topbar {
-    padding: 0 18px;
+    padding: 0 12px;
   }
   .workspace-page,
   .studio-page {
-    padding: 20px 18px;
+    padding: 14px 12px;
   }
   .dashboard-grid {
     grid-template-columns: minmax(0, 1fr) 235px;
@@ -4169,17 +4169,17 @@ select {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .system-page {
-    padding: 24px;
+    padding: 16px;
   }
   .system-page-heading {
-    gap: 18px;
+    gap: 12px;
   }
   .system-page-heading h2 {
     font-size: 29px;
   }
   .color-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px 16px;
+    gap: 12px 12px;
   }
   .color-token > span {
     height: 90px;
@@ -4194,7 +4194,7 @@ select {
     max-width: 50px;
   }
   .foundation-columns {
-    gap: 20px;
+    gap: 14px;
   }
   .system-facts > div {
     display: block;
@@ -4203,28 +4203,28 @@ select {
     margin-top: 5px;
   }
   .type-specimen {
-    gap: 22px;
+    gap: 16px;
     grid-template-columns: 1fr 1.3fr;
   }
   .type-hero {
-    padding: 18px;
+    padding: 12px;
     border-radius: var(--radius-panel);
   }
   .system-intent {
     max-width: 180px;
   }
   .component-section {
-    padding: 14px;
+    padding: 10px;
     border-radius: var(--radius-panel);
   }
   .pattern-table {
     grid-template-columns: 1fr;
   }
   .component-grid {
-    gap: 18px;
+    gap: 12px;
   }
   .component-catalogue summary {
-    gap: 16px;
+    gap: 12px;
   }
   .component-catalogue details > p {
     padding-left: 116px;
@@ -4239,7 +4239,7 @@ select {
     width: 140px;
   }
   [data-direction="edition"] .topbar-left {
-    gap: 22px;
+    gap: 16px;
   }
   [data-direction="edition"] .global-search span,
   [data-direction="edition"] .global-search kbd {
@@ -4247,17 +4247,17 @@ select {
   }
   [data-direction="edition"] .global-search {
     width: 28px;
-    height: 32px;
+    height: 28px;
   }
   [data-direction="edition"] .app-topbar {
-    padding: 0 18px;
+    padding: 0 12px;
   }
   .edition-subnav {
-    padding: 0 18px;
+    padding: 0 12px;
   }
   .edition-lead {
     grid-template-columns: 1.7fr 1fr;
-    gap: 14px;
+    gap: 10px;
   }
   .edition-lead .priority-art {
     width: 140px;
@@ -4277,7 +4277,7 @@ select {
 }
 @media (max-width: 899px) {
   .design-studio {
-    padding: 0 14px;
+    padding: 0 10px;
   }
   .studio-header {
     height: 70px;
@@ -4292,7 +4292,7 @@ select {
     gap: 10px;
   }
   .direction-card {
-    padding: 15px 13px;
+    padding: 10px 10px;
     min-height: 125px;
     border-radius: var(--radius-panel);
   }
@@ -4324,14 +4324,14 @@ select {
     width: 100%;
   }
   .explorer-nav nav {
-    gap: 18px;
+    gap: 12px;
   }
   .preview-caption > div:first-child > span:last-child {
     font-size: 10px;
   }
   .workspace-page,
   .studio-page {
-    padding: 18px 16px;
+    padding: 12px 12px;
   }
   .page-heading h2 {
     font-size: 30px;
@@ -4341,22 +4341,22 @@ select {
   }
   .dashboard-grid {
     grid-template-columns: minmax(0, 1fr) 200px;
-    gap: 16px;
+    gap: 12px;
   }
   .dashboard-rail {
-    padding-left: 14px;
+    padding-left: 10px;
   }
   .priority-art {
     width: 110px;
   }
   .priority-copy {
-    padding: 19px;
+    padding: 12px;
   }
   .priority h3 {
     font-size: 21px;
   }
   .summary-item {
-    padding: 0 13px;
+    padding: 0 10px;
   }
   .summary-item > div {
     display: block;
@@ -4374,17 +4374,17 @@ select {
     min-width: 390px;
   }
   .project-table td {
-    padding: 13px 7px;
+    padding: 10px 7px;
   }
   .project-table .date-cell,
   .project-table th:nth-child(3) {
     display: none;
   }
   .agent-detail-head {
-    padding: 14px;
+    padding: 10px;
   }
   .agent-detail-body {
-    padding: 16px;
+    padding: 12px;
   }
   .inspector {
     grid-template-columns: 200px minmax(0, 1fr);
@@ -4397,7 +4397,7 @@ select {
     box-shadow: var(--shadow-surface);
   }
   .agent-list {
-    padding: 18px 8px;
+    padding: 12px 8px;
   }
   .agent-list-item {
     gap: 8px;
@@ -4408,10 +4408,10 @@ select {
   }
   .agent-list-item .agent-glyph {
     width: 26px;
-    height: 30px;
+    height: 26px;
   }
   .agent-stats {
-    padding: 0 14px 16px;
+    padding: 0 10px 12px;
   }
   .agent-knowledge {
     flex-wrap: wrap;
@@ -4420,20 +4420,20 @@ select {
     grid-template-columns: 190px minmax(0, 1fr);
   }
   .reading-page {
-    padding: 18px;
+    padding: 12px;
   }
   .doc-title h2 {
     font-size: 29px;
   }
   .system-page {
-    padding: 22px 18px;
+    padding: 16px 12px;
   }
   .system-intent {
     display: none;
   }
   .type-specimen {
     grid-template-columns: 1fr 1.3fr;
-    gap: 18px;
+    gap: 12px;
   }
   .type-hero > p {
     font-size: 27px;
@@ -4446,10 +4446,10 @@ select {
   }
   .foundation-columns {
     grid-template-columns: 1fr 1fr;
-    gap: 18px;
+    gap: 12px;
   }
   .semantic-row {
-    gap: 14px;
+    gap: 10px;
   }
   .semantic-row strong {
     font-size: 9px;
@@ -4472,15 +4472,15 @@ select {
     grid-column: auto;
   }
   .component-section {
-    padding: 18px;
+    padding: 12px;
     border-radius: var(--radius-panel);
   }
   .migration-steps {
-    gap: 18px;
+    gap: 12px;
     grid-template-columns: 1fr;
   }
   .system-download {
-    padding: 16px;
+    padding: 12px;
     border-radius: var(--radius-panel);
   }
   .system-download p {
@@ -4498,11 +4498,11 @@ select {
   }
   [data-direction="instrument"] .dashboard-grid {
     grid-template-columns: minmax(0, 1fr) 200px;
-    gap: 16px;
+    gap: 12px;
   }
   [data-direction="instrument"] .schedule,
   [data-direction="instrument"] .agents-glance {
-    padding: 15px;
+    padding: 10px;
   }
   [data-direction="instrument"] .priority-art {
     display: none;
@@ -4511,14 +4511,14 @@ select {
     min-width: 330px;
   }
   [data-direction="instrument"] .summary-item {
-    padding: 0 13px;
+    padding: 0 10px;
   }
   [data-direction="instrument"] .summary-item:first-child {
     padding-left: 0;
   }
   .edition-lead {
     grid-template-columns: 1.5fr 1fr;
-    gap: 14px;
+    gap: 10px;
   }
   .edition-lead .priority-art {
     display: none;
@@ -4534,10 +4534,10 @@ select {
   }
   [data-direction="edition"] .dashboard-grid {
     grid-template-columns: minmax(0, 1fr) 215px;
-    gap: 16px;
+    gap: 12px;
   }
   [data-direction="edition"] .dashboard-rail {
-    padding-left: 16px;
+    padding-left: 12px;
   }
   [data-direction="edition"] .project-name strong {
     font-size: 11px;
@@ -4546,7 +4546,7 @@ select {
     font-size: 21px;
   }
   [data-direction="edition"] .workspace-page {
-    padding: 20px;
+    padding: 14px;
   }
   [data-direction="edition"] .app-switcher {
     gap: 4px;
@@ -4556,22 +4556,22 @@ select {
     padding: 9px;
   }
   [data-direction="edition"] .topbar-left {
-    gap: 18px;
+    gap: 12px;
   }
   .edition-subnav > span {
     font-size: 9px;
   }
   .edition-subnav .workspace-navigation {
-    gap: 14px;
+    gap: 10px;
   }
   [data-direction="edition"] .knowledge-page {
     grid-template-columns: 185px minmax(0, 1fr);
   }
   [data-direction="edition"] .knowledge-tree {
-    padding: 20px 15px;
+    padding: 14px 10px;
   }
   [data-direction="edition"] .reading-page {
-    padding: 18px;
+    padding: 12px;
   }
   [data-direction="edition"] .doc-title h2 {
     font-size: 36px;
@@ -4592,9 +4592,9 @@ select {
     padding: 0;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 16px;
+    gap: 12px;
     border-top: 1px solid var(--line);
-    padding-top: 18px;
+    padding-top: 12px;
   }
   .agents-glance {
     margin: 0;
@@ -4645,7 +4645,7 @@ select {
     border-bottom: 1px solid var(--line);
     display: grid;
     grid-template-columns: 1fr 1fr;
-    padding: 16px;
+    padding: 12px;
     gap: 5px 10px;
   }
   .agent-list > .search-field {
@@ -4664,14 +4664,14 @@ select {
   }
   .agent-detail-head {
     flex-wrap: nowrap;
-    padding: 18px;
+    padding: 12px;
   }
   .agent-detail-head > .btn {
     margin: 0;
   }
   .agent-stats {
     grid-template-columns: repeat(4, 1fr);
-    padding: 0 18px 18px;
+    padding: 0 12px 12px;
   }
   .agent-stats strong {
     font-size: 10px;
@@ -4690,7 +4690,7 @@ select {
   [data-direction="edition"] .knowledge-tree {
     border-right: 0;
     border-bottom: 1px solid var(--line);
-    padding: 14px 18px;
+    padding: 10px 12px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 5px 10px;
@@ -4715,7 +4715,7 @@ select {
   }
   .reading-page,
   [data-direction="edition"] .reading-page {
-    padding: 22px;
+    padding: 16px;
   }
   .doc-prose p {
     font-size: 13px;
@@ -4750,7 +4750,7 @@ select {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0;
     border-top: 1px solid var(--line);
-    padding: 16px 0 0;
+    padding: 12px 0 0;
   }
   .edition-lead .summary-item:first-child {
     padding-left: 0;
@@ -4766,12 +4766,12 @@ select {
     display: none;
   }
   [data-direction="edition"] .app-topbar {
-    padding: 0 16px;
+    padding: 0 12px;
     height: 65px;
     min-height: 65px;
   }
   [data-direction="edition"] .topbar-left {
-    gap: 14px;
+    gap: 10px;
   }
   [data-direction="edition"] .topbar-left .brand > span {
     font-size: 22px;
@@ -4787,10 +4787,10 @@ select {
     gap: 4px;
   }
   .edition-subnav {
-    padding: 0 16px;
+    padding: 0 12px;
   }
   .edition-subnav .workspace-navigation {
-    gap: 18px;
+    gap: 12px;
   }
   [data-direction="edition"] .agents-glance .section-head h3 {
     font-size: 20px;
@@ -4801,7 +4801,7 @@ select {
   }
   [data-direction="instrument"] .agents-glance {
     margin: 0;
-    padding: 18px;
+    padding: 12px;
   }
   [data-direction="instrument"] .system-health {
     margin: 0;
@@ -4820,7 +4820,7 @@ select {
   .type-hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0 14px;
+    gap: 0 10px;
     border-radius: var(--radius-panel);
   }
   .type-super {
@@ -4842,7 +4842,7 @@ select {
     gap: 0;
   }
   .spacing-scale {
-    gap: 15px;
+    gap: 10px;
   }
   .spacing-scale > div > span {
     max-width: none;
@@ -4887,13 +4887,13 @@ select {
 }
 @media (max-width: 559px) {
   .design-studio {
-    padding: 0 14px;
+    padding: 0 10px;
   }
   .studio-header {
     height: 63px;
   }
   .studio-brand {
-    gap: 14px;
+    gap: 10px;
     font-size: 10px;
   }
   .studio-brand .brand > span {
@@ -4975,7 +4975,7 @@ select {
     gap: 10px;
   }
   .explorer-nav nav {
-    gap: 18px;
+    gap: 12px;
   }
   .explorer-nav nav button {
     font-size: 10px;
@@ -4990,7 +4990,7 @@ select {
     padding: 7px 2px;
   }
   .preview-caption {
-    height: 58px;
+    height: 40px;
     gap: 12px;
     font-size: 10px;
   }
@@ -5019,7 +5019,7 @@ select {
     gap: 8px;
     flex-direction: column;
     font-size: 8px;
-    padding: 13px 0;
+    padding: 10px 0;
     line-height: 1.7;
   }
   .studio-footer {
@@ -5027,16 +5027,16 @@ select {
     align-items: flex-start;
     gap: 9px;
     margin-top: 10px;
-    padding: 16px 0;
+    padding: 12px 0;
     font-size: 9px;
   }
   .app-shell {
     min-height: 800px;
   }
   .app-topbar {
-    padding: 0 16px;
-    height: 54px;
-    min-height: 54px;
+    padding: 0 12px;
+    height: 38px;
+    min-height: 38px;
   }
   .topbar-left {
     gap: 8px;
@@ -5048,7 +5048,7 @@ select {
     display: none;
   }
   .global-search {
-    height: 36px;
+    height: 30px;
     width: 32px;
     justify-content: center;
   }
@@ -5057,15 +5057,15 @@ select {
   }
   .topbar-right .icon-btn:not([data-button]) {
     width: 32px;
-    height: 36px;
+    height: 30px;
   }
   .workspace-page,
   .studio-page {
-    padding: 16px 18px 20px;
+    padding: 12px 12px 14px;
   }
   .page-heading {
     align-items: flex-start;
-    gap: 15px;
+    gap: 10px;
     flex-wrap: wrap;
     margin-bottom: 24px;
   }
@@ -5083,7 +5083,7 @@ select {
   }
   .page-heading > .btn:not([data-button]) {
     font-size: 11px;
-    min-height: 30px;
+    min-height: 26px;
   }
   .page-context {
     font-size: 9px;
@@ -5091,11 +5091,11 @@ select {
   }
   .summary-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px 0;
-    padding: 14px 0;
+    gap: 10px 0;
+    padding: 10px 0;
   }
   .summary-item {
-    padding: 0 18px;
+    padding: 0 12px;
   }
   .summary-item:nth-child(3) {
     border: 0;
@@ -5121,7 +5121,7 @@ select {
     margin-bottom: 26px;
   }
   .priority-copy {
-    padding: 14px 16px;
+    padding: 10px 12px;
   }
   .priority h3 {
     font-size: 21px;
@@ -5144,7 +5144,7 @@ select {
     display: none;
   }
   .priority .btn:not([data-button]) {
-    min-height: 30px;
+    min-height: 26px;
     font-size: 10px;
   }
   .priority-label {
@@ -5170,7 +5170,7 @@ select {
     font-size: 9px;
   }
   .project-table td {
-    padding: 16px 8px;
+    padding: 12px 8px;
   }
   .project-table td:nth-child(4),
   .project-table th:nth-child(4) {
@@ -5186,8 +5186,8 @@ select {
     font-size: 9px;
   }
   .project-mark {
-    width: 30px;
-    height: 30px;
+    width: 26px;
+    height: 26px;
   }
   .project-mark svg {
     width: 29px;
@@ -5210,11 +5210,11 @@ select {
   .dashboard-rail,
   [data-direction="edition"] .dashboard-rail {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 12px;
   }
   .agents-glance {
     border-top: 1px solid var(--line);
-    padding-top: 16px;
+    padding-top: 12px;
   }
   .schedule .section-head h3,
   .agents-glance .section-head h3 {
@@ -5233,7 +5233,7 @@ select {
     font-size: 15px;
   }
   .agenda-item {
-    padding-bottom: 19px;
+    padding-bottom: 12px;
   }
   .agenda-item strong {
     font-size: 12px;
@@ -5267,11 +5267,11 @@ select {
     font-size: 10px;
   }
   .agent-glance-row .agent-glyph {
-    width: 30px;
-    height: 30px;
+    width: 26px;
+    height: 26px;
   }
   .knowledge-glance {
-    padding: 14px 16px;
+    padding: 10px 12px;
     border-radius: var(--radius-panel);
     background-color: var(--raise);
     background-image: var(--surface-gradient);
@@ -5290,7 +5290,7 @@ select {
     width: 16px;
   }
   .app-bottom {
-    padding: 13px 18px;
+    padding: 10px 12px;
     font-size: 8px;
   }
   .app-bottom > span:last-child {
@@ -5302,20 +5302,20 @@ select {
   .filter-bar select {
     font-size: 11px;
     padding-left: 8px;
-    padding-right: 14px;
+    padding-right: 10px;
   }
   .filter-bar .search-field {
     flex-basis: 100%;
   }
   .filter-bar .view-switch {
-    height: 32px;
+    height: 28px;
     align-items: center;
   }
   .project-cards {
     grid-template-columns: 1fr;
   }
   .project-card {
-    padding: 14px;
+    padding: 10px;
     border-radius: var(--radius-panel);
     background-color: var(--raise);
     background-image: var(--surface-gradient);
@@ -5346,7 +5346,7 @@ select {
   }
   .agent-list-item {
     gap: 6px;
-    padding: 11px 6px;
+    padding: 8px 6px;
   }
   .agent-list-item strong {
     font-size: 9px;
@@ -5365,12 +5365,12 @@ select {
     display: none;
   }
   .agent-detail-head {
-    padding: 16px 17px;
+    padding: 12px 12px;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 12px;
   }
   .agent-identity {
-    gap: 11px;
+    gap: 8px;
   }
   .agent-identity h3 {
     font-size: 23px;
@@ -5386,8 +5386,8 @@ select {
   }
   .agent-stats {
     grid-template-columns: 1fr 1fr;
-    padding: 0 17px 16px;
-    gap: 17px;
+    padding: 0 12px 12px;
+    gap: 12px;
   }
   .agent-stats > div:nth-child(2) {
     border: 0;
@@ -5399,15 +5399,15 @@ select {
     font-size: 11px;
   }
   .detail-tabs {
-    padding: 0 17px;
-    gap: 19px;
+    padding: 0 12px;
+    gap: 12px;
   }
   .detail-tabs button {
     font-size: 10px;
-    min-height: 36px;
+    min-height: 30px;
   }
   .agent-detail-body {
-    padding: 16px 17px;
+    padding: 12px 12px;
   }
   .agent-steps p {
     font-size: 11px;
@@ -5426,17 +5426,17 @@ select {
   }
   .knowledge-tree,
   [data-direction="edition"] .knowledge-tree {
-    padding: 14px 18px;
+    padding: 10px 12px;
     gap: 5px 10px;
   }
   .knowledge-tree > button {
     font-size: 10px;
-    padding: 11px 7px;
-    min-height: 36px;
+    padding: 8px 7px;
+    min-height: 30px;
   }
   .reading-page,
   [data-direction="edition"] .reading-page {
-    padding: 18px 14px;
+    padding: 12px 10px;
   }
   .doc-title h2 {
     font-size: 30px;
@@ -5464,7 +5464,7 @@ select {
     flex-basis: 100%;
   }
   .btn:not([data-button]) {
-    min-height: 36px;
+    min-height: 30px;
   }
   .icon-btn {
     border: 1px solid var(--icon-rest-border);
@@ -5473,14 +5473,14 @@ select {
     box-shadow: var(--icon-rest-shadow);
   }
   .icon-btn:not([data-button]) {
-    min-width: 30px;
-    min-height: 30px;
+    min-width: 26px;
+    min-height: 26px;
   }
   .field input,
   .field select,
   .field textarea {
     font-size: 16px;
-    min-height: 36px;
+    min-height: 30px;
   }
   .search-field {
     min-height: var(--control-h);
@@ -5494,10 +5494,10 @@ select {
     min-height: var(--control-h);
   }
   .modal-body {
-    padding: 16px;
+    padding: 12px;
   }
   .modal-head {
-    padding: 16px 16px;
+    padding: 12px 12px;
     background-color: var(--raise);
     background-image: var(--chrome-subtle-gradient);
     border-color: var(--chrome-divider);
@@ -5511,7 +5511,7 @@ select {
   .toast {
     font-size: 11px;
     line-height: 1.6;
-    padding: 12px 14px;
+    padding: 12px 10px;
     bottom: 16px;
     background: var(--raise);
     color: var(--ink);
@@ -5519,22 +5519,22 @@ select {
     box-shadow: var(--shadow-pop);
   }
   .edition-lead {
-    padding: 14px 0;
-    gap: 16px;
+    padding: 10px 0;
+    gap: 12px;
     margin-bottom: 27px;
   }
   .edition-lead .priority-art {
     width: 65px;
   }
   .edition-lead .priority-copy {
-    padding: 14px 16px;
+    padding: 10px 12px;
   }
   .edition-lead .priority h3 {
     font-size: 27px;
   }
   .edition-lead .summary-strip {
     grid-template-columns: repeat(2, 1fr);
-    gap: 14px 0;
+    gap: 10px 0;
   }
   .edition-lead .summary-item:nth-child(3) {
     padding-left: 0;
@@ -5551,10 +5551,10 @@ select {
     font-size: 37px;
   }
   .edition-subnav {
-    padding: 0 18px;
+    padding: 0 12px;
   }
   .edition-subnav .workspace-navigation {
-    gap: 16px;
+    gap: 12px;
     width: 100%;
     justify-content: space-between;
   }
@@ -5563,7 +5563,7 @@ select {
     gap: 5px;
   }
   [data-direction="edition"] .app-topbar {
-    padding: 14px 18px;
+    padding: 10px 12px;
     height: auto;
     min-height: 90px;
     align-items: flex-start;
@@ -5577,7 +5577,7 @@ select {
   }
   [data-direction="edition"] .app-switcher {
     margin: 16px 0 -4px;
-    gap: 14px;
+    gap: 10px;
   }
   [data-direction="edition"] .app-switcher button {
     padding: 0 0 7px;
@@ -5592,7 +5592,7 @@ select {
     right: 14px;
   }
   [data-direction="edition"] .workspace-page {
-    padding: 18px 18px;
+    padding: 12px 12px;
   }
   [data-direction="edition"] .page-heading h2 {
     font-size: 37px;
@@ -5619,7 +5619,7 @@ select {
     font-size: 13px;
   }
   [data-direction="instrument"] .summary-strip {
-    padding: 14px 17px;
+    padding: 10px 12px;
   }
   [data-direction="instrument"] .summary-item:nth-child(3) {
     padding-left: 0;
@@ -5631,33 +5631,33 @@ select {
     width: 70px;
   }
   [data-direction="instrument"] .priority-copy {
-    padding: 14px 16px;
+    padding: 10px 12px;
   }
   [data-direction="instrument"] .priority h3 {
     font-size: 21px;
   }
   [data-direction="instrument"] .dashboard-rail {
-    gap: 14px;
+    gap: 10px;
   }
   [data-direction="instrument"] .agents-glance,
   [data-direction="instrument"] .schedule {
-    padding: 14px;
+    padding: 10px;
   }
   [data-direction="instrument"] .project-list,
   [data-direction="instrument"] .task-page,
   [data-direction="instrument"] .activity-page {
-    padding: 17px;
+    padding: 12px;
   }
   [data-direction="instrument"] .project-table {
     min-width: 390px;
   }
   .system-page {
-    padding: 20px 14px;
+    padding: 14px 10px;
   }
   .system-page-heading {
     margin-bottom: 28px;
     padding-bottom: 27px;
-    gap: 18px;
+    gap: 12px;
   }
   .system-page-heading h2 {
     font-size: 29px;
@@ -5670,7 +5670,7 @@ select {
     font-size: 9px;
   }
   .foundation-section {
-    padding-bottom: 20px;
+    padding-bottom: 14px;
     margin-bottom: 30px;
   }
   .foundation-section > .section-head h3 {
@@ -5681,7 +5681,7 @@ select {
   }
   .color-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px 15px;
+    gap: 12px 10px;
   }
   .color-token > span {
     height: 95px;
@@ -5694,7 +5694,7 @@ select {
   }
   .semantic-row {
     grid-template-columns: 1fr 1fr;
-    gap: 14px;
+    gap: 10px;
   }
   .semantic-row .status {
     display: none;
@@ -5714,7 +5714,7 @@ select {
   }
   .type-hero {
     display: block;
-    padding: 16px;
+    padding: 12px;
     border-radius: var(--radius-panel);
   }
   .big-type {
@@ -5746,7 +5746,7 @@ select {
     margin-top: 4px;
   }
   .system-download {
-    padding: 16px;
+    padding: 12px;
     border-radius: var(--radius-panel);
   }
   .system-download h3 {
@@ -5757,7 +5757,7 @@ select {
     line-height: 1.7;
   }
   .component-section {
-    padding: 14px;
+    padding: 10px;
     border-radius: var(--radius-panel);
   }
   .component-section .section-head {
@@ -5774,12 +5774,12 @@ select {
   }
   .segments > button {
     font-size: 10px;
-    min-height: 30px;
+    min-height: 26px;
     padding: 7px 10px;
   }
   .principles-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 12px;
   }
   .principles-grid h3 {
     margin-bottom: 8px;
@@ -5790,11 +5790,11 @@ select {
   }
   .pattern-table > div {
     align-items: flex-start;
-    gap: 15px;
+    gap: 10px;
   }
   .wireframe {
     width: 65px;
-    height: 50px;
+    height: 36px;
   }
   .wireframe > i {
     width: 9px;
@@ -5812,7 +5812,7 @@ select {
     flex-wrap: wrap;
     gap: 7px;
     position: relative;
-    padding: 16px 18px 16px 0;
+    padding: 12px 12px 12px 0;
   }
   .component-catalogue summary strong {
     flex-basis: 100%;

@@ -1,6 +1,6 @@
 /* Controlled data compositions; typography and semantic colors use Contour tokens. */
 .ct-facet-list { display:flex; flex-direction:column; gap:0; min-width:0; font-family:var(--font-sans); }
-.ct-facet-list > button { display:flex; align-items:baseline; justify-content:space-between; gap:var(--space-3); width:100%; min-width:0; min-height:32px; padding:var(--space-1) var(--space-3); border:1px solid transparent; border-radius:0; background:transparent; box-shadow:none; color:var(--ink); text-align:left; font-size:var(--text-sm); font-weight:var(--weight-regular); line-height:var(--leading-normal); }
+.ct-facet-list > button { display:flex; align-items:baseline; justify-content:space-between; gap:var(--space-3); width:100%; min-width:0; min-height:28px; padding:var(--space-1) var(--space-3); border:1px solid transparent; border-radius:0; background:transparent; box-shadow:none; color:var(--ink); text-align:left; font-size:var(--text-sm); font-weight:var(--weight-regular); line-height:var(--leading-normal); }
 .ct-facet-list .ct-facet-label { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .ct-facet-list > button:hover:not(:disabled):not([aria-checked="true"]) { background:var(--chrome-row-hover); border-color:transparent; box-shadow:none; }
 .ct-facet-list > button[aria-checked="true"] { background:var(--tint); border-color:transparent; color:var(--link); font-weight:var(--weight-regular); }
@@ -32,7 +32,7 @@
 .ct-facet-list[data-compact] > button { min-height:28px;padding-block:2px; }
 .ct-facet-count { flex-shrink:0; }
 .ct-ranked-list li { min-width:0;position:relative; }
-.ct-rank-row { width:100%; padding:var(--space-4); border:0; border-radius:0; text-align:left; background:transparent; font-family:var(--font-sans); }
+.ct-rank-row { width:100%; padding:var(--space-2) var(--space-3); border:0; border-radius:0; text-align:left; background:transparent; font-family:var(--font-sans); }
 button.ct-rank-row:hover { background:var(--chrome-row-hover); border-color:transparent; }
 button.ct-rank-row[aria-selected="true"] { background:var(--tint); border-color:transparent; }
 button.ct-rank-row[aria-selected="true"] .ct-ranked-copy strong { color:var(--link); }
@@ -75,8 +75,8 @@ button.ct-rank-row[aria-selected="true"] .ct-ranked-copy strong { color:var(--li
 .ct-list-skeleton { display:block; min-width:64px; width:70%; height:1em; border-radius:var(--radius-control); background:var(--line); }
 .ct-ranked-header { position:sticky; top:0; z-index:1; padding-block:var(--space-3); background:var(--raise); }
 .ct-ranked-list li + li { border-top:1px solid var(--line); }
-.ct-rank-row { min-height:52px; }
-.ct-ranked-list [data-density="compact"] .ct-rank-row { min-height:36px; gap:var(--space-1) var(--space-3); }
+.ct-rank-row { min-height:36px; }
+.ct-ranked-list [data-density="compact"] .ct-rank-row { min-height:30px; gap:var(--space-1) var(--space-3); }
 .ct-ranked-list [data-bar-tone="quiet"] .ct-ranked-track > span { background:var(--dim); opacity:.4; }
 /* Accent remains a muted chart tint, never the action pink. */
 .ct-ranked-list [data-bar-tone="accent"] .ct-ranked-track > span { background:var(--chart-1); opacity:.55; }
@@ -88,7 +88,7 @@ a.ct-status-stat, button.ct-status-stat { cursor:pointer; }
 a.ct-status-stat:hover, button.ct-status-stat:hover { background:var(--sunken); }
 .ct-status-stat-value > .ct-list-skeleton { width:3ch; }
 .lib-stat-row:has(> .ct-status-stat) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:var(--space-3) var(--space-5); }
-.lib-stat-row > .ct-status-stat { display:grid; grid-template-rows:subgrid; grid-row:span 4; padding:var(--space-4); gap:var(--space-3); align-content:start; }
+.lib-stat-row > .ct-status-stat { display:grid; grid-template-rows:subgrid; grid-row:span 4; padding:var(--space-2) var(--space-3); gap:var(--space-2); align-content:start; }
 @media (max-width:640px) {
  .ct-facet-list > button, .ct-facet-list[data-compact] > button { min-height:var(--control-h); }
 }

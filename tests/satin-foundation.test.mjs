@@ -20,7 +20,7 @@ test('Satin Lift uses the approved brand, typography, corners and neutral dark s
 });
 test('Foundation preserves component sizing and edition/instrument identities',()=>{
  const tokens=tokensFor('contour');
- for(const [key,value] of Object.entries({'control-h':'32px','button-height':'32px','control-h-touch':'44px','button-padding-inline':'12px','text-field':'12px','text-sm':'13px','space-1':'4px','space-2':'8px','space-3':'12px','space-4':'16px','page-pad':'clamp(16px, 1.25vw, 28px)','side-w':'210px','top-h':'48px','list-w':'280px','scrollbar-size':'2px'}))assert.equal(tokens[key],value,key);
+ for(const [key,value] of Object.entries({'control-h':'28px','button-height':'28px','control-h-touch':'44px','button-padding-inline':'10px','text-field':'12px','text-sm':'13px','space-1':'4px','space-2':'8px','space-3':'12px','space-4':'14px','page-pad':'clamp(12px, 1vw, 20px)','side-w':'210px','top-h':'44px','list-w':'280px','scrollbar-size':'2px'}))assert.equal(tokens[key],value,key);
  assert.equal(tokensFor('edition')['font-sans'],"'DM Sans', sans-serif");assert.equal(tokensFor('instrument').action,'#2357CB');
 });
 test('Text and semantic notes pass contrast; exact brand choices stay explicit',()=>{

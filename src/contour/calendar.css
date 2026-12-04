@@ -88,10 +88,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
-  min-width: 30px;
-  min-height: 30px;
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  min-height: 26px;
   aspect-ratio: 1;
   padding: 0;
   border:1px solid transparent;
@@ -266,7 +266,7 @@
   }
   .ct-event-calendar-grid td {
     padding: var(--space-1) 0;
-    height: 64px;
+    height: 44px;
   }
   .ct-calendar-day-top {
     justify-content: center;
@@ -310,7 +310,7 @@
   }
   .ct-event-calendar-grid td {
     padding: var(--space-1) 0;
-    height: 64px;
+    height: 44px;
   }
   .ct-calendar-day-top {
     justify-content: center;

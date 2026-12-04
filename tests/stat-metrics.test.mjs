@@ -33,13 +33,13 @@ test('StatNote action semantics still cover the full metric without nesting an a
 
 test('Metric actions have shared useful padding, a full-width hover and an inset focus without changing typography',()=>{
  const base=rules(`.arlab-contour ${target}`).find(r=>!r.media).declarations;
- assert.equal(base.padding,'var(--space-4) var(--space-6)');assert.equal(base.width,'100%');assert.equal(base['box-sizing'],'border-box');
- assert.equal(base['min-height'],'var(--control-h-touch)');assert.equal(base['font-size'],undefined);assert.equal(base['font-weight'],undefined);
+ assert.equal(base.padding,'var(--space-2) var(--space-3)');assert.equal(base.width,'100%');assert.equal(base['box-sizing'],'border-box');
+ assert.equal(base['min-height'],'var(--control-h)');assert.equal(base['font-size'],undefined);assert.equal(base['font-weight'],undefined);
  assert.equal(rules(`.arlab-contour ${target}:hover`)[0].declarations.background,'var(--chrome-row-hover)');
  const focus=rules(`.arlab-contour ${target}:focus-visible`)[0].declarations;
  assert.equal(focus['outline-offset'],'calc(-1 * var(--line-width))');assert.equal(focus['box-shadow'],'none');
  const phone=rules(`.arlab-contour ${target}`).find(r=>r.media==='(max-width:640px)').declarations;
- assert.equal(phone.padding,'var(--space-3) var(--space-4)');
+ assert.equal(phone.padding,'var(--space-2) var(--space-3)');
  const rows=rules('.arlab-contour :is(.lib-stat-row,.ct-stat-note-row):has(> :is([data-interactive],a.ct-status-stat,button.ct-status-stat))')[0].declarations;
  assert.equal(rows['column-gap'],'0');assert.equal(rows['border-radius'],'var(--radius-panel)');assert.equal(rows.overflow,'hidden');
 });

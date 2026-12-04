@@ -93,8 +93,8 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  min-height: 30px;
-  min-width: 30px;
+  min-height: 26px;
+  min-width: 26px;
   padding: 6px 10px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
@@ -323,7 +323,7 @@
   display: grid;
   justify-items: center;
   gap: 8px;
-  padding: 18px;
+  padding: 12px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   color: var(--dim);
@@ -342,8 +342,8 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 16px;
-  padding: 14px;
+  gap: 12px;
+  padding: 10px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
@@ -374,7 +374,7 @@
 .ct-countdown {
   display: grid;
   gap: 4px;
-  padding: 16px;
+  padding: 12px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
@@ -490,7 +490,7 @@
 .themed-preview.ct-guided-tour .arlab-tour {
   position: fixed;
   width: min(340px, calc(100vw - 32px));
-  padding: 14px;
+  padding: 10px;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
@@ -654,15 +654,15 @@
   gap: 12px;
 }
 .ct-media-card figcaption > div > button {
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
   padding: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 .ct-media-drop {
-  padding: 18px;
+  padding: 12px;
   background: var(--ground);
   border-radius: var(--radius-panel);
   background-color: var(--raise);
@@ -685,7 +685,7 @@
   gap: 10px;
   width: 100%;
   min-height: var(--control-h);
-  padding: 8px 11px;
+  padding: 4px 10px;
   border: var(--line-width) solid var(--line);
   border-radius: var(--radius-sm);
   color: var(--ink);
@@ -744,7 +744,7 @@
   margin: 0;
   width: 304px;
   max-width: calc(100vw - 16px);
-  padding: 16px;
+  padding: 12px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
   background: var(--raise);
@@ -772,8 +772,8 @@
 .ct-calendar-heading button {
   display: grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
   background: var(--chrome-control-surface);
@@ -861,7 +861,7 @@
 }
 .ct-reorder li {
   position: relative;
-  min-height: 54px;
+  min-height: 38px;
   padding: 10px;
   transition:
     transform 0.16s ease,
@@ -927,9 +927,9 @@
 }
 
 .ct-media-drop.file-drop-target {
-  padding: 18px 17px;
+  padding: 12px 12px;
   margin: 0 18px 16px;
-  gap: 15px;
+  gap: 10px;
 }
 .ct-media-drop.file-drop-target > .document-outline {
   display: flex;
@@ -949,7 +949,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--raise);
-  padding: 16px;
+  padding: 12px;
   background-color: var(--raise);
   background-image: var(--surface-gradient);
   background-origin: padding-box,border-box;
@@ -980,7 +980,7 @@
   gap: 5px;
   min-width: 48px;
   width: 48px;
-  height: 32px;
+  height: 28px;
   padding: 4px;
   border: 1px solid var(--line);
   background: var(--chrome-control-surface);
@@ -1044,8 +1044,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 18px 14px;
+  gap: 12px;
+  padding: 12px 10px;
   border-bottom: 1px solid var(--line);
   background-color: var(--raise);
   background-image: var(--chrome-subtle-gradient);
@@ -1083,7 +1083,7 @@
   font-size:var(--text-table-heading);
   font-weight:var(--weight-medium);
   color: var(--dim);
-  padding: 8px 14px;
+  padding: 8px 10px;
   border-bottom: 1px solid var(--line);
   background-image: var(--chrome-subtle-gradient);
   border-color: var(--chrome-divider);
@@ -1095,7 +1095,7 @@
   gap: 8px;
 }
 .ct-data-table td {
-  padding: 9px 14px;
+  padding: 9px 10px;
   border-bottom: 1px solid var(--line);
   color: var(--ink);
   line-height: var(--leading-normal);
@@ -1122,8 +1122,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
-  padding: 12px 16px;
+  gap: 12px;
+  padding: 12px 12px;
   border-top: 1px solid var(--line);
   background: var(--raise);
   background-color: var(--raise);
@@ -1181,7 +1181,7 @@
   width: 260px;
   max-width: calc(100vw - 16px);
   max-height: calc(100dvh - 16px);
-  padding: 16px;
+  padding: 12px;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
   background: var(--raise);
@@ -1239,7 +1239,7 @@
   display: grid;
   justify-items: center;
   gap: 10px;
-  padding: 40px 16px;
+  padding: 40px 12px;
   color: var(--dim);
 }
 .ct-table-empty p {
@@ -1264,7 +1264,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 18px 16px;
+  padding: 12px 12px;
   border-bottom: 1px solid var(--line);
   flex-shrink: 0;
 }
@@ -1295,7 +1295,7 @@
   height: 100%;
 }
 .ct-filter-sections > section {
-  padding: 18px 16px;
+  padding: 12px 12px;
   border-bottom: 1px solid var(--line);
 }
 .ct-filter-sections > section:last-child {
@@ -1307,7 +1307,7 @@
   font-weight: var(--weight-medium);
 }
 .ct-filter-checks {display:grid;gap:var(--space-1);min-width:0;}
-.ct-filter-checks > .lib-choice[data-choice="checkbox"] {align-items:baseline;min-height:32px;column-gap:var(--space-2);margin:0;padding-block:6px;min-width:0;cursor:pointer;}
+.ct-filter-checks > .lib-choice[data-choice="checkbox"] {align-items:baseline;min-height:28px;column-gap:var(--space-2);margin:0;padding-block:6px;min-width:0;cursor:pointer;}
 .ct-filter-checks .ct-choice-label {display:block;min-width:0;overflow:hidden;line-height:20px;font-size:var(--text-sm);}
 .ct-filter-option-label {display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .ct-filter-checks .ct-choice-trailing {align-self:baseline;min-width:max-content;text-align:end;}
@@ -1317,7 +1317,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 12px 16px;
+  padding: 12px 12px;
   border-top: 1px solid var(--line);
   flex-shrink: 0;
 }
@@ -1327,8 +1327,8 @@
   display: flex;
   align-items: center;
   flex-direction: column;
-  gap: 16px;
-  padding: 16px 8px;
+  gap: 12px;
+  padding: 12px 8px;
   border-left: 1px solid var(--line);
   background: var(--raise);
 }
@@ -1448,7 +1448,7 @@
 .ct-editor-document > div {min-width:0;}
 .ct-editor-document h2 {margin:0;font-family:var(--font-display);font-size:var(--text-sm);font-weight:var(--weight-heading);line-height:var(--leading-normal);letter-spacing:0;overflow-wrap:anywhere;}
 .ct-editor-document p {margin:var(--space-1) 0 0;color:var(--dim);font-size:var(--text-xs);line-height:var(--leading-normal);}
-.ct-editor-document-mark {display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border:var(--line-width) solid var(--chrome-line);border-radius:var(--radius-control);background:var(--chrome-control-surface);color:var(--dim);}
+.ct-editor-document-mark {display:grid;place-items:center;width:28px;height:28px;flex:0 0 28px;border:var(--line-width) solid var(--chrome-line);border-radius:var(--radius-control);background:var(--chrome-control-surface);color:var(--dim);}
 .ct-editor-header-actions,.ct-editor-toolbar {display:flex;align-items:center;flex-wrap:wrap;gap:var(--space-2);min-width:0;}
 .ct-editor-header-actions {justify-content:flex-end;}
 .ct-editor-header-actions .icon-btn[aria-pressed="true"] {border-color:var(--accent-line);background:var(--accent-soft);background-image:none;color:var(--link);}
@@ -1485,7 +1485,7 @@
 .ct-code > figcaption p {margin:0;color:var(--dim);font-size:var(--text-xs);line-height:var(--leading-normal);}
 .ct-code-body {display:grid;grid-template-columns:minmax(180px,220px) minmax(0,1fr);align-items:center;gap:var(--space-6);padding:var(--space-6);}
 .ct-code-stage {display:grid;justify-items:center;gap:var(--space-3);}
-.ct-code-image {display:grid;place-items:center;width:184px;height:184px;padding:14px;box-sizing:border-box;border:1px solid var(--line);border-radius:var(--radius-control);background:white;color:#1B1B1E;}
+.ct-code-image {display:grid;place-items:center;width:184px;height:184px;padding:10px;box-sizing:border-box;border:1px solid var(--line);border-radius:var(--radius-control);background:white;color:#1B1B1E;}
 .ct-code-image img {display:block;width:100%;height:100%;object-fit:contain;}
 .ct-code-image [role=alert] {font-size:var(--text-xs);text-align:center;}
 .ct-code-scan-note {color:var(--dim);font-size:var(--text-2xs);}
@@ -1515,7 +1515,7 @@
 /* Compact two-digit time controls without decorative chevrons. */
 .ct-time-controls {gap:var(--space-2);}
 .ct-time-controls > .dropdown {flex:0 0 40px;width:40px;max-width:40px;}
-.ct-time-controls .dropdown-trigger {min-height:30px;height:30px;padding-inline:var(--space-1);font-size:var(--text-xs);}
+.ct-time-controls .dropdown-trigger {min-height:26px;height:26px;padding-inline:var(--space-1);font-size:var(--text-xs);}
 .ct-time-controls .dropdown-trigger > svg {display:none;}
 .ct-code-kind {border:0;background:none;padding:0;}
 .ct-code > figcaption {display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-2);}
@@ -1547,7 +1547,7 @@
 .themed-preview.ct-guided-tour .ct-tour-layer[data-phase="leaving"] :is(.arlab-tour,.arlab-tour-ring) {opacity:0;transition-duration:90ms;pointer-events:none;}
 .themed-preview.ct-guided-tour .ct-tour-layer[data-phase="entering"] :is(.arlab-tour,.arlab-tour-ring) {opacity:0;transition:none;pointer-events:none;}
 @media(prefers-reduced-motion:reduce){.themed-preview.ct-guided-tour :is(.arlab-tour,.arlab-tour-ring) {transition:none;}}
-.ct-table-sort {min-height:28px;padding:var(--space-1) var(--space-2);gap:var(--space-2);color:var(--dim);font:inherit;transition:background var(--dur-fast),color var(--dur-fast);}
+.ct-table-sort {min-height:24px;padding:2px var(--space-1);gap:var(--space-2);color:var(--dim);font:inherit;transition:background var(--dur-fast),color var(--dur-fast);}
 .ct-table-sort:hover:not(:disabled) {color:var(--ink);}
 .ct-table-sort:focus-visible {outline-offset:calc(-1 * var(--line-width));}
 .ct-sort-head[aria-sort="ascending"] .ct-table-sort,.ct-sort-head[aria-sort="descending"] .ct-table-sort {color:var(--ink);}

@@ -1,6 +1,6 @@
 .ct-page-frame {display:flex;flex-direction:column;height:100%;min-height:0;min-width:0;flex:1;}
 .ct-page-frame-header,.ct-page-frame-footer {flex:none;min-width:0;}
-.ct-page-frame-header {padding:var(--space-6);border-bottom:1px solid var(--line);}
+.ct-page-frame-header {padding:var(--space-4);border-bottom:1px solid var(--line);}
 .ct-page-frame-header>.lib-pagebar {margin:0;padding-bottom:0;}
 .ct-page-frame[data-has-tabs] > .ct-page-frame-header {border-bottom:0;padding-bottom:var(--space-3);}
 .ct-page-frame-tabs {flex:none;min-width:0;padding-inline:var(--space-6);border-bottom:1px solid var(--line);}

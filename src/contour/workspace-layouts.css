@@ -3,7 +3,7 @@
 .ct-workspace-content-scroll {flex:1;min-height:0;}
 .ct-workspace-content-scroll > .scroll-viewport {height:100%;}
 .ct-workspace-content > .ct-save-bar {flex-shrink:0;}
-.ct-workspace-page {padding:var(--workspace-padding,20px);display:grid;gap:var(--space-6);background-image:var(--page-gradient);background-attachment:local;min-width:0;}
+.ct-workspace-page {padding:var(--workspace-padding,14px);display:grid;gap:var(--space-6);background-image:var(--page-gradient);background-attachment:local;min-width:0;}
 .ct-workspace-intro {display:flex;justify-content:space-between;align-items:center;gap:var(--space-5);padding-bottom:var(--space-2);}
 .ct-workspace-intro h2 {margin:0;font:var(--weight-heading) var(--text-workspace-heading,26px)/var(--leading-tight) var(--font-display);letter-spacing:0;color:var(--ink);}
 .ct-workspace-intro p {margin:var(--space-2) 0 0;color:var(--dim);font:var(--weight-regular) var(--text-sm)/var(--leading-relaxed,1.7) var(--font-sans);}

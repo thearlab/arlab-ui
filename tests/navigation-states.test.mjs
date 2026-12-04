@@ -39,7 +39,7 @@ test('rail geometry, brands and labels share one transition without changing ico
  assert.equal(closed.width,'var(--cn-rail-width)');assert.equal(closed['flex-basis'],'var(--cn-rail-width)');assert.equal(rail.overflow,'hidden');
  for(const label of ['.contour-space-name','.contour-rail-action-label'])assert.match(props(label).transition,/var\(--cn-rail-duration\) var\(--cn-rail-easing\)/);
  assert.match(props('.contour-rail-brand-variant').transition,/var\(--cn-rail-duration\) var\(--cn-rail-easing\)/);
- assert.equal(props('.contour-space-control').padding,'6px 11px');assert.equal(props('.contour-rail-action').padding,'6px 11px');
+ assert.equal(props('.contour-space-control').padding,'2px 10px');assert.equal(props('.contour-rail-action').padding,'2px 10px');
  assert.equal(props('.contour-rail-action[data-compact]')['justify-content'],undefined);
  const compactLabel=props('.contour-shell[data-rail-collapsed] .contour-spaces-list:not([data-mobile]) .contour-space-name');assert.equal(compactLabel.opacity,'0');assert.equal(compactLabel.display,undefined);
  const reduced=[];css.walkAtRules('media',rule=>{if(rule.params==='prefers-reduced-motion:reduce'||rule.params==='(prefers-reduced-motion:reduce)')reduced.push(rule.toString());});
@@ -56,7 +56,7 @@ test('the tour stylesheet fades opacity only, leaving no positional travel in V2
 
 test('page icons share the rail raised, hover and pressed material without changing geometry',()=>{
  const icon=props('.contour-navigation-item-icon');
- assert.equal(icon.width,'24px');assert.equal(icon.height,'24px');
+ assert.equal(icon.width,'20px');assert.equal(icon.height,'20px');
  assert.equal(icon['box-shadow'],'var(--icon-rest-shadow,var(--toggle-shadow,none))');
  const hover=props('.contour-navigation-item:hover:not(:disabled):not([aria-current="page"]) .contour-navigation-item-icon');
  assert.match(hover['box-shadow'],/icon-hover-shadow/);assert.match(hover['background-image'],/button-chrome-hover-gradient/);
