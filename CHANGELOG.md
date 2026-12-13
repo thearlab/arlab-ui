@@ -2,6 +2,10 @@
 
 Full notes per release are in `docs/RELEASE-beta.N.md`.
 
+## 2.1.1
+
+- `docs/contour-tokens.json` now matches 2.1.0's real token values (written from `tokensFor` at build time: `control-h` 28px, `top-h` 44px, light and dark). No component change.
+
 ## 2.1.0
 
 - Compact and responsive on every screen (plans/ui-density-responsive.md, Laure 4 Dec 2026): Windows at 125% and 150% scaling showed every size too large.
