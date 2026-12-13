@@ -31,3 +31,8 @@ for (const file of fs.readdirSync('src/contour/fonts')) {
 console.log('Satoshi uses its official Fontshare stylesheet; self-hosted DM Mono assets copied.');
 
 fs.copyFileSync('src/contour/favicon.svg','dist/contour/favicon.svg');
+
+// docs/contour-tokens.json ships in the package for agents and tools: written from the code so it never drifts.
+const { tokensFor } = await import('../dist/contour/system.js');
+fs.writeFileSync('docs/contour-tokens.json', JSON.stringify({ light: tokensFor('contour', 'light'), dark: tokensFor('contour', 'dark') }, null, 2) + '\n');
+console.log('docs/contour-tokens.json written from tokensFor.');
